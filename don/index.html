@@ -394,7 +394,7 @@ footer img{height:24px;width:auto;filter:brightness(.85)}
         <button data-a="30">30 €</button><button data-a="75">75 €</button><button data-a="300">300 €</button><button data-a="750">750 €</button><button data-a="1500">1 500 €</button><button data-a="3000" class="on">3 000 €</button>
       </div>
     </div>
-    <div class="payin-frame"><iframe id="payinFrame" title="Formulaire de don FundRazr" loading="lazy" allow="payment *" data-src="1"></iframe><div class="payin-load">Chargement du formulaire sécurisé…</div></div>
+    <div class="payin-frame"><iframe id="payinFrame" title="Formulaire de don FundRazr" loading="lazy" data-src="1"></iframe><div class="payin-load">Chargement du formulaire sécurisé…</div></div>
   </div>
 </div></section>
 
@@ -481,7 +481,7 @@ footer img{height:24px;width:auto;filter:brightness(.85)}
 <div class="pay" id="pay" aria-hidden="true">
   <div class="pay-box" role="dialog" aria-label="Faire un don">
     <div class="pay-hd"><b>Parrainer un fauteuil AKKAY-300</b><span>Paiement sécurisé · FundRazr</span><button class="pay-x" aria-label="Fermer">×</button></div>
-    <iframe id="payFrame" title="Paiement du don" allow="payment *"></iframe>
+    <iframe id="payFrame" title="Paiement du don"></iframe>
     <a class="pay-alt" id="payAlt" target="_blank" rel="noopener">Le formulaire ne s'affiche pas ? Ouvrir sur FundRazr ↗</a>
   </div>
 </div>
@@ -494,7 +494,7 @@ const FUNDRAZR='https://fundrazr.com/92nOJf?ref=ab_74kXUta9lTJ74kXUta9lTJ';
 const VIDEO_SRC='../assets/video-fondateur.mp4';
 const RAISED=330, GOAL=24000, DONORS=10;
 /* ==================== */
-const EMBED='https://fundrazr.com/embed/pay/92nOJf?v=1&compactLightbox=false&ref=ab_74kXUta9lTJ74kXUta9lTJ&xdm_e='+encodeURIComponent(location.origin)+'&xdm_c=innovalogie&xdm_p=1';
+const EMBED='https://fundrazr.com/embed/pay/92nOJf?v=1&compactLightbox=false&xdm_e='+encodeURIComponent(location.origin)+'&xdm_c=default1&xdm_p=1';
 const payUrl=a=>EMBED+(a?'&amount='+a:'');
 const pay=document.getElementById('pay'),pf=document.getElementById('payFrame'),alt=document.getElementById('payAlt');
 alt.href=FUNDRAZR.replace('fundrazr.com/92nOJf','fundrazr.com/campaigns/92nOJf/pay');
