@@ -153,6 +153,9 @@ section{padding:110px 0}
 .tier.star{background:var(--ink);color:#fff;border-color:var(--ink)}
 .tier.star p{color:#c2c9d8}.tier.star .gauge div{background:rgba(255,255,255,.12)}
 .tier.star .cta{background:var(--grad);color:var(--ink)}.tier.star .cta:before{background:#fff}
+.secure{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:10px;font-size:12px;font-weight:700;color:var(--muted)}
+.secure svg{width:13px;height:13px}
+.tier.star .secure{color:#aab3c5}
 .tnote{text-align:center;margin-top:26px;color:var(--muted);font-size:14px;font-weight:600}
 @media(max-width:940px){.tiers{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.tiers{grid-template-columns:1fr}}
@@ -235,30 +238,6 @@ footer img{height:24px;width:auto;filter:brightness(.85)}
 @media(max-width:760px){.stick{display:flex}.top .cta{display:none}}
 
 
-/* paiement intégré */
-.payin{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start;padding:44px;border-radius:36px;background:var(--card);border:1px solid var(--line)}
-.payin h2{font-size:clamp(30px,3.4vw,46px);margin:14px 0 16px}
-.payin p{color:var(--ink2)}
-.payin ul{list-style:none;margin:22px 0;display:grid;gap:10px;font-weight:600;font-size:15px}
-.payin li:before{content:"✓";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--paper2);margin-right:10px;font-size:12px;color:#139e97}
-.payin-amts{display:flex;flex-wrap:wrap;gap:8px}
-.payin-amts button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:10px 16px;font:800 15px Manrope;cursor:pointer;color:var(--ink)}
-.payin-amts button.on,.payin-amts button:hover{border-color:var(--ink);background:var(--ink);color:#fff}
-.payin-frame{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#fff;height:1180px}
-.payin-frame iframe{position:relative;z-index:1;width:100%;height:100%;border:0}
-.payin-load{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font-weight:700}
-@media(max-width:900px){.payin{grid-template-columns:1fr;padding:22px}.payin-frame{height:1250px;margin:0 -8px}}
-.pay{position:fixed;inset:0;z-index:100;background:rgba(17,26,43,.72);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px}
-.pay.on{display:flex}
-.pay-box{width:min(720px,100%);height:min(92vh,1000px);background:#fff;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 40px 100px -20px rgba(0,0,0,.5);animation:pin .35s cubic-bezier(.2,.8,.2,1)}
-@keyframes pin{from{transform:translateY(30px);opacity:0}}
-.pay-hd{display:flex;align-items:center;gap:12px;padding:16px 18px 16px 22px;border-bottom:1px solid var(--line);background:var(--paper)}
-.pay-hd b{font-family:Fraunces;font-size:18px}
-.pay-hd span{font-size:13px;color:var(--muted);font-weight:600;flex:1}
-.pay-x{border:0;background:var(--ink);color:#fff;width:38px;height:38px;border-radius:50%;font-size:22px;line-height:1;cursor:pointer}
-.pay iframe{flex:1;width:100%;border:0}
-.pay-alt{display:block;text-align:center;padding:10px;font-size:13px;color:var(--muted);font-weight:600;border-top:1px solid var(--line)}
-@media(max-width:600px){.pay{padding:0}.pay-box{height:100%;border-radius:0}.pay-hd span{display:none}}
 .rv{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
 .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
@@ -286,7 +265,7 @@ footer img{height:24px;width:auto;filter:brightness(.85)}
     </div>
     <div class="row rv d3">
       <a class="cta lg fz" data-amount="30" href="#"><span>Je parraine dès 30 €</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <small>2 minutes · CB, Google Pay, Apple Pay ou PayPal</small>
+      <small>🔒 Paiement sécurisé sur FundRazr · CB, Google Pay, Apple Pay ou PayPal</small>
     </div>
   </div>
   <div class="vidcol rv d1">
@@ -367,36 +346,16 @@ footer img{height:24px;width:auto;filter:brightness(.85)}
 <section id="paliers" style="padding-top:0"><div class="wrap">
   <div class="sh c"><span class="kick rv">Choisissez votre impact</span><h2 class="serif rv d1">Chaque euro fait <em>avancer un fauteuil.</em></h2><p class="rv d2">Un parrainage intégral (3 000 €) couvre 100 % d'un AKKAY-300 remis gratuitement et son suivi technique.</p></div>
   <div class="tiers">
-    <div class="tier rv"><div class="amt">30<small>€</small></div><div class="nm">Sponsor Mobilité</div><div class="gauge"><div><i style="width:1%"></i></div>1 %</div><p>Les éléments de sécurité et de commande : les premiers mètres d'autonomie d'un bénéficiaire.</p><a class="cta fz" data-amount="30" href="#"><span>Donner 30 €</span></a></div>
-    <div class="tier rv d1"><div class="amt">75<small>€</small></div><div class="nm">Sponsor Assemblage</div><div class="gauge"><div><i style="width:2.5%"></i></div>2,5 %</div><p>Les composants électriques et le câblage, achetés auprès de nos fournisseurs locaux.</p><a class="cta fz" data-amount="75" href="#"><span>Donner 75 €</span></a></div>
-    <div class="tier rv d2"><div class="amt">300<small>€</small></div><div class="nm">Sponsor Motorisation</div><div class="gauge"><div><i style="width:10%"></i></div>10 %</div><p>Les motoréducteurs 320 W et les roues tout-terrain 9″/14″ qui font avancer le fauteuil.</p><a class="cta fz" data-amount="300" href="#"><span>Donner 300 €</span></a></div>
-    <div class="tier rv"><div class="amt">750<small>€</small></div><div class="nm">Sponsor Châssis & Ergonomie</div><div class="gauge"><div><i style="width:25%"></i></div>25 %</div><p>La structure en acier haute résistance et l'assise ergonomique renforcée.</p><a class="cta fz" data-amount="750" href="#"><span>Donner 750 €</span></a></div>
-    <div class="tier rv d1"><span class="rib">À deux ou en famille</span><div class="amt">1 500<small>€</small></div><div class="nm">Co-parrainage d'un fauteuil</div><div class="gauge"><div><i style="width:50%"></i></div>50 %</div><p>Idéal pour deux amis, collègues ou familles de la diaspora qui équipent ensemble un bénéficiaire.</p><a class="cta fz" data-amount="1500" href="#"><span>Co-parrainer</span></a></div>
-    <div class="tier star rv d2"><span class="rib">Impact complet</span><div class="amt">3 000<small>€</small></div><div class="nm">Parrainage intégral AKKAY-300</div><div class="gauge"><div><i style="width:100%"></i></div>100 %</div><p>Un fauteuil complet offert à un bénéficiaire prioritaire, avec rapport photo/vidéo de la remise.</p><a class="cta fz" data-amount="3000" href="#"><span>Offrir un fauteuil</span></a></div>
+    <div class="tier rv"><div class="amt">30<small>€</small></div><div class="nm">Sponsor Mobilité</div><div class="gauge"><div><i style="width:1%"></i></div>1 %</div><p>Les éléments de sécurité et de commande : les premiers mètres d'autonomie d'un bénéficiaire.</p><a class="cta fz" data-amount="30" href="#"><span>Donner 30 €</span></a><span class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>Paiement sécurisé sur FundRazr</span></div>
+    <div class="tier rv d1"><div class="amt">75<small>€</small></div><div class="nm">Sponsor Assemblage</div><div class="gauge"><div><i style="width:2.5%"></i></div>2,5 %</div><p>Les composants électriques et le câblage, achetés auprès de nos fournisseurs locaux.</p><a class="cta fz" data-amount="75" href="#"><span>Donner 75 €</span></a><span class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>Paiement sécurisé sur FundRazr</span></div>
+    <div class="tier rv d2"><div class="amt">300<small>€</small></div><div class="nm">Sponsor Motorisation</div><div class="gauge"><div><i style="width:10%"></i></div>10 %</div><p>Les motoréducteurs 320 W et les roues tout-terrain 9″/14″ qui font avancer le fauteuil.</p><a class="cta fz" data-amount="300" href="#"><span>Donner 300 €</span></a><span class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>Paiement sécurisé sur FundRazr</span></div>
+    <div class="tier rv"><div class="amt">750<small>€</small></div><div class="nm">Sponsor Châssis & Ergonomie</div><div class="gauge"><div><i style="width:25%"></i></div>25 %</div><p>La structure en acier haute résistance et l'assise ergonomique renforcée.</p><a class="cta fz" data-amount="750" href="#"><span>Donner 750 €</span></a><span class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>Paiement sécurisé sur FundRazr</span></div>
+    <div class="tier rv d1"><span class="rib">À deux ou en famille</span><div class="amt">1 500<small>€</small></div><div class="nm">Co-parrainage d'un fauteuil</div><div class="gauge"><div><i style="width:50%"></i></div>50 %</div><p>Idéal pour deux amis, collègues ou familles de la diaspora qui équipent ensemble un bénéficiaire.</p><a class="cta fz" data-amount="1500" href="#"><span>Co-parrainer</span></a><span class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>Paiement sécurisé sur FundRazr</span></div>
+    <div class="tier star rv d2"><span class="rib">Impact complet</span><div class="amt">3 000<small>€</small></div><div class="nm">Parrainage intégral AKKAY-300</div><div class="gauge"><div><i style="width:100%"></i></div>100 %</div><p>Un fauteuil complet offert à un bénéficiaire prioritaire, avec rapport photo/vidéo de la remise.</p><a class="cta fz" data-amount="3000" href="#"><span>Offrir un fauteuil</span></a><span class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>Paiement sécurisé sur FundRazr</span></div>
   </div>
-  <p class="tnote">Montant libre possible dans le formulaire (bouton « Other »).</p>
+  <p class="tnote">Vous serez redirigé vers FundRazr, plateforme officielle de la campagne, avec le montant déjà sélectionné. Montant libre possible (bouton « Other »).</p>
 </div></section>
 
-
-<!-- 6b. DON DIRECT -->
-<section id="donner" style="padding-top:0"><div class="wrap">
-  <div class="payin rv">
-    <div class="payin-txt">
-      <span class="kick">Don en ligne sécurisé</span>
-      <h2 class="serif">Faites votre don <em>ici, en 2 minutes.</em></h2>
-      <p>Choisissez un montant, renseignez votre nom et votre e-mail, puis payez par carte bancaire, Google Pay, Apple Pay ou PayPal. Le paiement est traité par FundRazr, la plateforme officielle de la campagne.</p>
-      <ul>
-        <li>Paiement chiffré via Stripe et PayPal</li>
-        <li>Reçu envoyé par e-mail</li>
-        <li>Rapport photo/vidéo de la remise pour un parrainage intégral</li>
-      </ul>
-      <div class="payin-amts" id="payinAmts">
-        <button data-a="30">30 €</button><button data-a="75">75 €</button><button data-a="300">300 €</button><button data-a="750">750 €</button><button data-a="1500">1 500 €</button><button data-a="3000" class="on">3 000 €</button>
-      </div>
-    </div>
-    <div class="payin-frame"><iframe id="payinFrame" title="Formulaire de don FundRazr" loading="lazy" data-src="1"></iframe><div class="payin-load">Chargement du formulaire sécurisé…</div></div>
-  </div>
-</div></section>
 
 <!-- 7. TRANSPARENCE -->
 <section style="padding-top:0"><div class="wrap">
@@ -478,14 +437,7 @@ footer img{height:24px;width:auto;filter:brightness(.85)}
   <span>© 2026 INNOVALOGIE · AKKAY-300 Made in Algeria · <a href="mailto:innovalogie@gmail.com">innovalogie@gmail.com</a></span>
 </div></footer>
 
-<div class="pay" id="pay" aria-hidden="true">
-  <div class="pay-box" role="dialog" aria-label="Faire un don">
-    <div class="pay-hd"><b>Parrainer un fauteuil AKKAY-300</b><span>Paiement sécurisé · FundRazr</span><button class="pay-x" aria-label="Fermer">×</button></div>
-    <iframe id="payFrame" title="Paiement du don"></iframe>
-    <a class="pay-alt" id="payAlt" target="_blank" rel="noopener">Le formulaire ne s'affiche pas ? Ouvrir sur FundRazr ↗</a>
-  </div>
-</div>
-<div class="stick" id="stick"><div><b>Offrez la liberté de bouger</b>Parrainage dès 30 €</div><a class="cta fz" href="#"><span>Je parraine</span></a></div>
+<div class="stick" id="stick"><div><b>Offrez la liberté de bouger</b>Dès 30 € · paiement sur FundRazr</div><a class="cta fz" data-amount="30" href="#"><span>Je parraine</span></a></div>
 
 <script>
 (()=>{
@@ -494,18 +446,8 @@ const FUNDRAZR='https://fundrazr.com/92nOJf?ref=ab_74kXUta9lTJ74kXUta9lTJ';
 const VIDEO_SRC='../assets/video-fondateur.mp4';
 const RAISED=330, GOAL=24000, DONORS=10;
 /* ==================== */
-const EMBED='https://fundrazr.com/embed/pay/92nOJf?v=1&compactLightbox=false&xdm_e='+encodeURIComponent(location.origin)+'&xdm_c=default1&xdm_p=1';
-const payUrl=a=>EMBED+(a?'&amount='+a:'');
-const pay=document.getElementById('pay'),pf=document.getElementById('payFrame'),alt=document.getElementById('payAlt');
-alt.href=FUNDRAZR.replace('fundrazr.com/92nOJf','fundrazr.com/campaigns/92nOJf/pay');
-const openPay=a=>{pf.src=payUrl(a);pay.classList.add('on');pay.setAttribute('aria-hidden','false');document.documentElement.style.overflow='hidden'};
-const closePay=()=>{pay.classList.remove('on');pay.setAttribute('aria-hidden','true');document.documentElement.style.overflow='';pf.src='about:blank'};
-pay.querySelector('.pay-x').onclick=closePay;pay.addEventListener('click',e=>{if(e.target===pay)closePay()});addEventListener('keydown',e=>{if(e.key==='Escape')closePay()});
-document.querySelectorAll('a.fz').forEach(a=>{a.href=FUNDRAZR;a.addEventListener('click',e=>{e.preventDefault();openPay(a.dataset.amount||'')})});
-const pin=document.getElementById('payinFrame');let pinA='3000';
-const loadPin=()=>{pin.src=payUrl(pinA)};
-new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){loadPin();o.disconnect()}},{rootMargin:'600px'}).observe(pin);
-document.querySelectorAll('#payinAmts button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#payinAmts button').forEach(x=>x.classList.toggle('on',x===b));pinA=b.dataset.a;loadPin()});
+const PAY=a=>'https://fundrazr.com/campaigns/92nOJf/pay?'+(a?'amount='+a+'&':'')+'ref=ab_74kXUta9lTJ74kXUta9lTJ';
+document.querySelectorAll('a.fz').forEach(a=>{a.href=PAY(a.dataset.amount||'');a.target='_blank';a.rel='noopener'});
 document.getElementById('raised').textContent=RAISED.toLocaleString('fr-FR')+' €';
 document.getElementById('donors').textContent=DONORS;
 const v=document.getElementById('vid'),ov=document.getElementById('vidov');
