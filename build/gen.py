@@ -135,19 +135,26 @@ def cta_band(don, title='Dès 30 €, vous faites avancer un fauteuil.', btn='Pa
 
 # ---------------------------------------------------------------- pages
 def p_home(base, a, don):
-    return f'''<header class="hero" id="top">
-  <div class="slides" id="slides"><img class="on" src="{a}action-3.jpg" alt=""><img src="{a}action-4.jpg" alt=""><img src="{a}action-1.jpg" alt=""><img src="{a}action-2.jpg" alt=""></div>
+    return f'''<header class="hero hero-p" id="top">
   <div class="wrap hero-grid">
     <div>
       <span class="pill rv"><b>AKKAY-300</b> Ingénierie & mobilité électrique</span>
       <h1 class="display rv d1">La liberté de bouger,<br><span class="gt">conçue en Algérie.</span></h1>
       <p class="lead rv d2">L'AKKAY-300 est le premier fauteuil roulant électrique de catégorie B Made in Algeria : robuste, confortable, et réparable ici, avec des pièces disponibles localement.</p>
       <div class="ctas rv d3"><a class="btn btn-p" href="{base}akkay-300/">Découvrir l'AKKAY-300 {ARROW}</a><a class="btn btn-g" href="{don}">Soutenir la campagne</a></div>
+      <div class="hero-stats">
+        <div class="hs rv d1"><strong class="gt" data-c="3">0</strong><span>fauteuils<br>finalisés</span></div>
+        <div class="hs rv d2"><strong class="gt" data-c="6">0</strong><span>en cours de<br>fabrication</span></div>
+        <div class="hs rv d3"><strong class="gt" data-c="10">0</strong><span>structures<br>prêtes</span></div>
+      </div>
     </div>
-    <div class="hero-stats">
-      <div class="hs rv d1"><strong class="gt" data-c="3">0</strong><span>fauteuils<br>finalisés</span></div>
-      <div class="hs rv d2"><strong class="gt" data-c="6">0</strong><span>en cours de<br>fabrication</span></div>
-      <div class="hs rv d3"><strong class="gt" data-c="10">0</strong><span>structures<br>prêtes</span></div>
+    <div class="hero-prod rv d1">
+      <div class="halo"></div><div class="orbit"></div>
+      <img src="{a}akkay-cut.webp" alt="Fauteuil roulant électrique AKKAY-300">
+      <div class="floor"></div>
+      <span class="chip c1"><b>2 × 320 W</b>motorisation</span>
+      <span class="chip c2"><b>EN 12184</b>catégorie B</span>
+      <span class="chip c3"><b>150 kg</b>charge utile</span>
     </div>
   </div>
 </header>
