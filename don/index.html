@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INNOVALOGIE</title>
+<meta name="description" content="Parrainez un fauteuil roulant électrique AKKAY-300, fabriqué en Algérie et remis gratuitement à une personne à mobilité réduite. Dès 30 €.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Offrez la liberté de bouger — Parrainez un fauteuil AKKAY-300">
+<meta property="og:description" content="Chaque fauteuil parrainé est remis gratuitement à une personne à mobilité réduite en Algérie, avec reportage photo/vidéo. Dès 30 €.">
+<meta property="og:image" content="../assets/og.jpg">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6f1e8;--paper2:#efe7da;--card:#fffdf9;--ink:#111a2b;--ink2:#2b3447;--muted:#6b6f7b;--line:#e3d9c9;--cyan:#3fcfc7;--lilac:#b57ef0;--grad:linear-gradient(100deg,#5fe3dc,#9bb5f2 50%,#c38ef3);--warm:#e8673c;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Manrope,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;-webkit-user-drag:none}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.serif{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;line-height:1.06}
+.serif em{font-style:italic;font-weight:500}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--warm)}
+.kick:before{content:"";width:22px;height:2px;background:currentColor}
+.hl{background:linear-gradient(transparent 62%,rgba(95,227,220,.45) 62%,rgba(195,142,243,.45) 92%,transparent 92%)}
+
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:18px 30px;border-radius:999px;background:var(--ink);color:#fff;font-weight:800;font-size:16px;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s;box-shadow:0 14px 34px -14px rgba(17,26,43,.6);white-space:nowrap}
+.cta:before{content:"";position:absolute;inset:0;background:var(--grad);opacity:0;transition:opacity .3s}
+.cta>*{position:relative}
+.cta:hover{transform:translateY(-2px);color:var(--ink)}
+.cta:hover:before{opacity:1}
+.cta svg{width:18px;height:18px}
+.cta.lg{padding:22px 38px;font-size:18px}
+.cta.grad{background:var(--grad);color:var(--ink)}
+.cta.grad:before{background:var(--ink)}
+.cta.grad:hover{color:#fff}
+.heart{animation:beat 1.6s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.22)}24%{transform:scale(1)}36%{transform:scale(1.14)}}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:40;background:rgba(246,241,232,.86);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+.top.s{border-color:var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.top img{height:30px;width:auto;filter:saturate(1.2) brightness(.85)}
+.top .cta{padding:12px 22px;font-size:14px}
+
+/* HERO */
+.hero{padding:44px 0 80px}
+.hero-g{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,5.6vw,76px);margin:18px 0 22px}
+.hero .sub{font-size:clamp(17px,1.5vw,20px);color:var(--ink2);max-width:520px}
+.trust{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 30px}
+.trust span{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700;padding:8px 13px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.trust svg{width:15px;height:15px;color:var(--cyan)}
+.hero .row{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.hero .row small{color:var(--muted);font-size:14px;font-weight:600}
+
+/* VIDEO slot */
+.vid{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:16/10;background:#0b1222;box-shadow:0 40px 80px -40px rgba(17,26,43,.55);isolation:isolate}
+.vid img.poster,.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vid .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,18,34,.05),rgba(11,18,34,.7));display:flex;flex-direction:column;justify-content:flex-end;padding:26px;color:#fff;cursor:pointer;transition:opacity .4s}
+.vid .play{position:absolute;top:50%;left:50%;width:92px;height:92px;margin:-46px 0 0 -46px;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;color:var(--ink);transition:transform .3s}
+.vid .play:before{content:"";position:absolute;inset:-12px;border-radius:50%;border:2px solid rgba(255,255,255,.6);animation:pulse 2s infinite}
+@keyframes pulse{from{transform:scale(.9);opacity:1}to{transform:scale(1.35);opacity:0}}
+.vid .ov:hover .play{transform:scale(1.07)}
+.vid .play svg{width:30px;height:30px;margin-left:5px}
+.vid .who{font-weight:800;font-size:15px}.vid .who span{display:block;font-weight:500;opacity:.8;font-size:14px}
+.vid .badge{position:absolute;top:18px;left:18px;background:var(--warm);color:#fff;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.vid.playing .ov{opacity:0;pointer-events:none}
+
+/* progress card */
+.pcard{margin-top:18px;padding:22px 24px;border-radius:22px;background:var(--card);border:1px solid var(--line);display:grid;grid-template-columns:1fr auto;gap:10px 24px;align-items:center}
+.pcard .bar{grid-column:1/-1;height:10px;border-radius:10px;background:var(--paper2);overflow:hidden}
+.pcard .bar i{display:block;height:100%;width:0;border-radius:10px;background:var(--grad);transition:width 2s cubic-bezier(.2,.8,.2,1)}
+.pcard b{font-family:Fraunces;font-size:26px}
+.pcard .m{font-size:14px;color:var(--muted);font-weight:600}
+.pcard .stg{text-align:right;font-size:14px;color:var(--muted);font-weight:600}
+.pcard .stg strong{display:block;color:var(--ink);font-size:15px}
+
+@media(max-width:600px){.vid{aspect-ratio:4/3}.vid .play{width:68px;height:68px;margin:-50px 0 0 -34px}.vid .play svg{width:24px;height:24px}.vid .who{font-size:14px}.vid .who span{font-size:12px}.pcard{padding:18px}.pcard b{font-size:22px}}
+@media(max-width:940px){.hero-g{grid-template-columns:1fr;gap:34px}.hero .vidcol{order:-1}.hero{padding-top:18px}}
+
+section{padding:110px 0}
+.sh{max-width:760px;margin-bottom:56px}
+.sh.c{margin-inline:auto;text-align:center}
+.sh h2{font-size:clamp(32px,4vw,54px);margin:14px 0 16px}
+.sh p{color:var(--ink2);font-size:18px}
+
+/* problem */
+.prob{background:var(--ink);color:#eef1f7;border-radius:40px;margin:0 2vw;padding:110px 0}
+.prob .kick{color:#ffb08f}
+.prob .sh p{color:#b9c1d1}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pi{padding:34px 30px;border-radius:24px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08)}
+.pi .n{font-family:Fraunces;font-size:56px;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pi h3{font-size:19px;margin:16px 0 8px}
+.pi p{color:#aab3c5;font-size:15px}
+.quote{margin-top:60px;text-align:center;font-family:Fraunces;font-style:italic;font-size:clamp(24px,3vw,40px);line-height:1.25;max-width:880px;margin-inline:auto}
+.quote span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(max-width:860px){.pg{grid-template-columns:1fr}.prob{border-radius:28px;padding:80px 0}}
+
+/* solution */
+.sol{display:grid;grid-template-columns:.95fr 1.05fr;gap:60px;align-items:center}
+.sol .ph{border-radius:30px;overflow:hidden;position:relative;aspect-ratio:4/5;background:#fff}
+.sol .ph img{width:100%;height:100%;object-fit:cover}
+.sol .ph .lbl{position:absolute;left:18px;bottom:18px;right:18px;background:rgba(255,253,249,.94);backdrop-filter:blur(8px);border-radius:18px;padding:16px 18px;display:flex;gap:14px;align-items:center;font-size:14px;font-weight:600}
+.sol .ph .lbl b{font-family:Fraunces;font-size:30px;line-height:1}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:30px 0 34px}
+.chip{padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.chip strong{display:block;font-family:Fraunces;font-size:24px}
+.chip span{font-size:14px;color:var(--muted);font-weight:600}
+@media(max-width:860px){.sol{grid-template-columns:1fr;gap:34px}.sol .ph{aspect-ratio:4/4}}
+
+/* how */
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
+.hw{padding:34px;border-radius:24px;background:var(--card);border:1px solid var(--line);position:relative}
+.hw:before{counter-increment:s;content:"0" counter(s);font-family:Fraunces;font-size:15px;font-weight:700;color:var(--warm)}
+.hw .ic{width:58px;height:58px;border-radius:18px;background:var(--paper2);display:grid;place-items:center;margin:18px 0 20px}
+.hw .ic svg{width:28px;height:28px}
+.hw h3{font-size:20px;margin-bottom:8px}
+.hw p{color:var(--ink2);font-size:15px}
+@media(max-width:860px){.how{grid-template-columns:1fr}}
+
+/* impact */
+.imp{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+.imp .big{border-radius:30px;overflow:hidden;position:relative;min-height:520px}
+.imp .big img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.imp .big:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(17,26,43,.85))}
+.imp .big p{position:absolute;z-index:1;left:30px;right:30px;bottom:28px;color:#fff;font-family:Fraunces;font-size:clamp(22px,2.2vw,30px);line-height:1.2}
+.ilist{display:grid;gap:14px}
+.il{display:flex;gap:18px;padding:24px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.il i{font-style:normal;font-size:26px;width:52px;height:52px;flex:none;border-radius:16px;display:grid;place-items:center;background:var(--paper2)}
+.il h3{font-size:18px;margin-bottom:4px}
+.il p{font-size:15px;color:var(--ink2)}
+@media(max-width:860px){.imp{grid-template-columns:1fr}.imp .big{min-height:380px}}
+
+/* tiers */
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tier{position:relative;padding:30px 28px 28px;border-radius:26px;background:var(--card);border:1.5px solid var(--line);display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s,border-color .35s}
+.tier:hover{transform:translateY(-6px);box-shadow:0 30px 60px -34px rgba(17,26,43,.45);border-color:var(--ink)}
+.tier .amt{font-family:Fraunces;font-size:52px;font-weight:700;line-height:1}
+.tier .amt small{font-size:.5em}
+.tier .nm{font-weight:800;margin:10px 0 4px}
+.tier p{color:var(--ink2);font-size:15px;flex:1;margin-bottom:22px}
+.tier .gauge{display:flex;align-items:center;gap:12px;margin:18px 0 6px;font-size:13px;font-weight:700;color:var(--muted)}
+.tier .gauge div{flex:1;height:8px;border-radius:8px;background:var(--paper2);overflow:hidden}
+.tier .gauge div i{display:block;height:100%;background:var(--grad);border-radius:8px}
+.tier .cta{width:100%;padding:15px}
+.tier .rib{position:absolute;top:-13px;right:22px;font-size:12px;font-weight:800;letter-spacing:.04em;padding:6px 12px;border-radius:999px;background:var(--warm);color:#fff}
+.tier.star{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tier.star p{color:#c2c9d8}.tier.star .gauge div{background:rgba(255,255,255,.12)}
+.tier.star .cta{background:var(--grad);color:var(--ink)}.tier.star .cta:before{background:#fff}
+.tnote{text-align:center;margin-top:26px;color:var(--muted);font-size:14px;font-weight:600}
+@media(max-width:940px){.tiers{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.tiers{grid-template-columns:1fr}}
+
+/* funds */
+.funds{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center;padding:60px;border-radius:36px;background:var(--card);border:1px solid var(--line)}
+.donut{position:relative;width:min(320px,100%);aspect-ratio:1;margin:auto}
+.donut svg{width:100%;height:100%;transform:rotate(-90deg)}
+.donut circle{fill:none;stroke-width:22}
+.donut .a{stroke:url(#gd);stroke-dasharray:0 628;transition:stroke-dasharray 2s cubic-bezier(.2,.8,.2,1)}
+.donut .b{stroke:var(--warm);stroke-dasharray:0 628;transition:stroke-dasharray 2s cubic-bezier(.2,.8,.2,1) .3s}
+.donut.in .a{stroke-dasharray:404 628}
+.donut.in .b{stroke-dasharray:212 628;stroke-dashoffset:-412}
+.donut .c{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.donut .c b{font-family:Fraunces;font-size:44px;display:block;line-height:1}
+.donut .c span{font-size:13px;color:var(--muted);font-weight:700}
+.fl{display:grid;gap:22px}
+.fl div{display:flex;gap:18px}
+.fl .pc{font-family:Fraunces;font-size:34px;font-weight:700;min-width:120px;line-height:1;white-space:nowrap}
+.fl h3{font-size:18px;margin-bottom:4px}
+.fl p{font-size:15px;color:var(--ink2)}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:middle}
+.legal{margin-top:6px;padding:16px 18px;border-radius:16px;background:var(--paper);font-size:14px;color:var(--ink2)}
+.funds>*,.fl div>div{min-width:0}
+@media(max-width:860px){.funds{grid-template-columns:minmax(0,1fr);padding:28px 22px;gap:36px}.fl div{flex-direction:column;gap:6px}.fl .pc{font-size:30px}}
+
+/* proof gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px}
+.gal figure{border-radius:22px;overflow:hidden;position:relative;background:#fff}
+.gal figure img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figure.contain img{object-fit:contain;padding:12px}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,253,249,.94);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700}
+.g1{grid-column:span 2;grid-row:span 2}.g2{grid-row:span 2}
+@media(max-width:860px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}.g2{grid-row:span 1}}
+
+/* partners */
+.parts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pt{padding:30px;border-radius:24px;background:var(--card);border:1px solid var(--line);text-align:center}
+.pt img{width:96px;height:96px;border-radius:50%;object-fit:contain;padding:6px;margin:0 auto 18px;border:1px solid var(--line);background:#fff}
+.pt h3{font-size:18px}
+.pt .city{font-size:13px;font-weight:800;color:var(--warm);letter-spacing:.06em;text-transform:uppercase;margin:4px 0 10px}
+.pt p{font-size:15px;color:var(--ink2)}
+@media(max-width:860px){.parts{grid-template-columns:1fr}}
+
+/* supporters */
+.sup{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:46px}
+.sp{display:flex;align-items:center;gap:12px;padding:12px 18px 12px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:14px}
+.sp i{font-style:normal;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--grad);font-weight:800;font-size:14px}
+.sp em{color:var(--muted);font-style:normal}
+
+/* faq */
+.faq{max-width:820px;margin:auto}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-weight:800;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-family:Fraunces;font-size:28px;line-height:1;transition:transform .3s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{padding:0 0 24px;color:var(--ink2);max-width:700px}
+
+/* final */
+.final{margin:0 2vw;border-radius:40px;overflow:hidden;position:relative;isolation:isolate;padding:130px 0;text-align:center;color:#fff}
+.final>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.final:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(17,26,43,.72),rgba(17,26,43,.9))}
+.final h2{font-size:clamp(34px,5vw,68px);max-width:900px;margin:18px auto 22px}
+.final p{color:#d4dae6;max-width:600px;margin:0 auto 36px;font-size:18px}
+.final .kick{color:#ffb08f}
+.final .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.final .alt{display:inline-flex;align-items:center;padding:20px 26px;border-radius:999px;border:1px solid rgba(255,255,255,.3);font-weight:700}
+
+footer{padding:40px 0 120px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer img{height:24px;width:auto;filter:brightness(.85)}
+
+/* sticky mobile */
+.stick{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:none;align-items:center;gap:12px;padding:10px 10px 10px 18px;border-radius:999px;background:rgba(17,26,43,.94);backdrop-filter:blur(12px);color:#fff;transform:translateY(140%);transition:transform .4s cubic-bezier(.2,.8,.2,1);box-shadow:0 20px 40px -10px rgba(0,0,0,.4)}
+.stick.on{transform:none}
+.stick div{flex:1;font-size:13px;line-height:1.3}.stick b{display:block;font-size:15px}
+.stick .cta{padding:13px 20px;font-size:15px;background:var(--grad);color:var(--ink)}
+@media(max-width:760px){.stick{display:flex}.top .cta{display:none}}
+
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="top" id="top"><div class="wrap">
+  <a href="../"><img src="../assets/logo.png" alt="INNOVALOGIE"></a>
+  <a class="cta fz" href="#"><span>Parrainer un fauteuil</span> <svg class="heart" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 4.2 2.4h2c.6-1.3 2.1-2.4 4.2-2.4 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg></a>
+</div></div>
+
+<!-- 1. HERO : émotion + vidéo + preuve + CTA -->
+<header class="hero"><div class="wrap hero-g">
+  <div>
+    <span class="kick rv">Campagne de parrainage · AKKAY-300</span>
+    <h1 class="serif rv d1">Un fauteuil, c'est <em class="hl">une porte ouverte</em> vers la vie.</h1>
+    <p class="sub rv d2">En Algérie, des milliers d'enfants et d'adultes à mobilité réduite ne peuvent pas sortir de chez eux sans aide. Parrainez un fauteuil électrique fabriqué ici : il sera <strong>remis gratuitement</strong> à une personne qui l'attend.</p>
+    <div class="trust rv d2">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>Paiement sécurisé</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>Norme EN 12184</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Remise filmée</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg>SAV local</span>
+    </div>
+    <div class="row rv d3">
+      <a class="cta lg fz" href="#"><span>Je parraine dès 30 €</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <small>2 minutes · CB ou PayPal</small>
+    </div>
+  </div>
+  <div class="vidcol rv d1">
+    <!-- EMPLACEMENT VIDÉO DU GÉRANT : renseigner VIDEO_SRC dans le script en bas -->
+    <div class="vid" id="vid">
+      <img class="poster" src="../assets/action-3.jpg" alt="">
+      <span class="badge">▶ Message du fondateur</span>
+      <div class="ov" id="vidov">
+        <div class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></div>
+        <div class="who">Le fondateur d'INNOVALOGIE vous explique le projet<span>Pourquoi l'AKKAY-300, et à qui il est destiné</span></div>
+      </div>
+    </div>
+    <div class="pcard">
+      <div><b id="raised">330 €</b> <span class="m">collectés · <span id="donors">10</span> parrains</span></div>
+      <div class="stg"><strong>Palier 1 : 24 000 €</strong>8 fauteuils</div>
+      <div class="bar"><i id="pbar"></i></div>
+    </div>
+  </div>
+</div></header>
+
+<!-- 2. LE PROBLÈME -->
+<section class="prob"><div class="wrap">
+  <div class="sh">
+    <span class="kick rv">Le défi</span>
+    <h2 class="serif rv d1">Pour beaucoup, sortir de chez soi reste <em>un rêve lointain.</em></h2>
+    <p class="rv d2">En Algérie, la quasi-totalité des fauteuils roulants électriques sont importés. Résultat : ceux qui en ont le plus besoin en sont privés.</p>
+  </div>
+  <div class="pg">
+    <div class="pi rv"><div class="n">€€€</div><h3>Des prix inaccessibles</h3><p>Importés, les fauteuils électriques coûtent bien plus que ce que la plupart des familles peuvent payer.</p></div>
+    <div class="pi rv d1"><div class="n">∞</div><h3>Des délais interminables</h3><p>Des mois d'attente pour s'en procurer un, quand il est disponible.</p></div>
+    <div class="pi rv d2"><div class="n">0</div><h3>Pas de pièces, pas de réparation</h3><p>À la moindre panne, le fauteuil s'arrête faute de pièces et de maintenance de proximité.</p></div>
+  </div>
+  <p class="quote rv">« Quelques minutes de votre soutien… <span>des années de liberté</span> pour eux. »</p>
+</div></section>
+
+<!-- 3. LA SOLUTION -->
+<section><div class="wrap sol">
+  <div class="ph rv"><img src="../assets/vue-reelle.jpg" alt="Le fauteuil AKKAY-300"><div class="lbl"><b>1<sup>er</sup></b>fauteuil roulant électrique de catégorie B conçu et assemblé en Algérie</div></div>
+  <div>
+    <span class="kick rv">Notre solution</span>
+    <h2 class="serif rv d1" style="font-size:clamp(32px,4vw,52px);margin:14px 0 18px">L'AKKAY-300 : conçu par des ingénieurs algériens, <em>pour le terrain algérien.</em></h2>
+    <p class="rv d2" style="color:var(--ink2);font-size:18px">Châssis acier renforcé pour franchir trottoirs et pentes, batteries disponibles localement, réparation possible ici. Votre parrainage finance l'assemblage d'un fauteuil remis gratuitement à un bénéficiaire.</p>
+    <div class="chips rv d2">
+      <div class="chip"><strong>60 %</strong><span>d'intégration locale</span></div>
+      <div class="chip"><strong>150 kg</strong><span>de charge utile</span></div>
+      <div class="chip"><strong>10 km/h</strong><span>intérieur & extérieur</span></div>
+      <div class="chip"><strong>11,5°</strong><span>de pente franchissable</span></div>
+    </div>
+    <a class="cta fz rv d3" href="#"><span>Je finance un fauteuil</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</div></section>
+
+<!-- 4. COMMENT ÇA MARCHE -->
+<section style="padding-top:0"><div class="wrap">
+  <div class="sh c"><span class="kick rv">Comment ça marche</span><h2 class="serif rv d1">Votre don devient <em>un fauteuil, livré en main propre.</em></h2></div>
+  <div class="how">
+    <div class="hw rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111a2b" stroke-width="1.8"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 4.2 2.4h2c.6-1.3 2.1-2.4 4.2-2.4 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg></div><h3>Vous parrainez</h3><p>De 30 € à 3 000 €, seul ou à plusieurs. Paiement sécurisé en ligne sur FundRazr.</p></div>
+    <div class="hw rv d1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111a2b" stroke-width="1.8"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 005.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div><h3>Nous fabriquons</h3><p>Notre atelier assemble l'AKKAY-300 : composants, usinage du châssis, montage et pièces de rechange.</p></div>
+    <div class="hw rv d2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#111a2b" stroke-width="1.8"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg></div><h3>Il est remis, filmé</h3><p>Le fauteuil est offert à un bénéficiaire choisi avec nos associations partenaires, avec reportage photo/vidéo.</p></div>
+  </div>
+</div></section>
+
+<!-- 5. IMPACT -->
+<section style="padding-top:0"><div class="wrap">
+  <div class="sh"><span class="kick rv">Ce que vous rendez possible</span><h2 class="serif rv d1">Bien plus qu'un équipement : <em>une vie qui reprend.</em></h2></div>
+  <div class="imp">
+    <div class="big rv"><img src="../assets/action-2.jpg" alt="Un utilisateur en fauteuil électrique dans la rue"><p>« Une première unité a déjà été remise sur le terrain. Les suivantes n'attendent que vous. »</p></div>
+    <div class="ilist">
+      <div class="il rv"><i>♿</i><div><h3>Se déplacer librement</h3><p>Franchir trottoirs et pentes grâce à un châssis robuste.</p></div></div>
+      <div class="il rv d1"><i>🧍</i><div><h3>Autonomie et dignité</h3><p>Accomplir les gestes du quotidien sans attendre l'aide d'un tiers.</p></div></div>
+      <div class="il rv d2"><i>🎒</i><div><h3>Retrouver l'école, la vie sociale</h3><p>Permettre à un enfant de rejoindre l'école, à un adulte de retrouver sa communauté.</p></div></div>
+      <div class="il rv d3"><i>🏡</i><div><h3>Soulager les familles</h3><p>Alléger la charge physique quotidienne des parents et des aidants.</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 6. PALIERS -->
+<section id="paliers" style="padding-top:0"><div class="wrap">
+  <div class="sh c"><span class="kick rv">Choisissez votre impact</span><h2 class="serif rv d1">Chaque euro fait <em>avancer un fauteuil.</em></h2><p class="rv d2">Un parrainage intégral (3 000 €) couvre 100 % d'un AKKAY-300 remis gratuitement et son suivi technique.</p></div>
+  <div class="tiers">
+    <div class="tier rv"><div class="amt">30<small>€</small></div><div class="nm">Sponsor Mobilité</div><div class="gauge"><div><i style="width:1%"></i></div>1 %</div><p>Les éléments de sécurité et de commande : les premiers mètres d'autonomie d'un bénéficiaire.</p><a class="cta fz" href="#"><span>Donner 30 €</span></a></div>
+    <div class="tier rv d1"><div class="amt">75<small>€</small></div><div class="nm">Sponsor Assemblage</div><div class="gauge"><div><i style="width:2.5%"></i></div>2,5 %</div><p>Les composants électriques et le câblage, achetés auprès de nos fournisseurs locaux.</p><a class="cta fz" href="#"><span>Donner 75 €</span></a></div>
+    <div class="tier rv d2"><div class="amt">300<small>€</small></div><div class="nm">Sponsor Motorisation</div><div class="gauge"><div><i style="width:10%"></i></div>10 %</div><p>Les motoréducteurs 320 W et les roues tout-terrain 9″/14″ qui font avancer le fauteuil.</p><a class="cta fz" href="#"><span>Donner 300 €</span></a></div>
+    <div class="tier rv"><div class="amt">750<small>€</small></div><div class="nm">Sponsor Châssis & Ergonomie</div><div class="gauge"><div><i style="width:25%"></i></div>25 %</div><p>La structure en acier haute résistance et l'assise ergonomique renforcée.</p><a class="cta fz" href="#"><span>Donner 750 €</span></a></div>
+    <div class="tier rv d1"><span class="rib">À deux ou en famille</span><div class="amt">1 500<small>€</small></div><div class="nm">Co-parrainage d'un fauteuil</div><div class="gauge"><div><i style="width:50%"></i></div>50 %</div><p>Idéal pour deux amis, collègues ou familles de la diaspora qui équipent ensemble un bénéficiaire.</p><a class="cta fz" href="#"><span>Co-parrainer</span></a></div>
+    <div class="tier star rv d2"><span class="rib">Impact complet</span><div class="amt">3 000<small>€</small></div><div class="nm">Parrainage intégral AKKAY-300</div><div class="gauge"><div><i style="width:100%"></i></div>100 %</div><p>Un fauteuil complet offert à un bénéficiaire prioritaire, avec rapport photo/vidéo de la remise.</p><a class="cta fz" href="#"><span>Offrir un fauteuil</span></a></div>
+  </div>
+  <p class="tnote">Vous pouvez aussi donner le montant de votre choix sur la page de la campagne.</p>
+</div></section>
+
+<!-- 7. TRANSPARENCE -->
+<section style="padding-top:0"><div class="wrap">
+  <div class="funds">
+    <div class="donut rv" id="donut">
+      <svg viewBox="0 0 240 240"><defs><linearGradient id="gd" x1="0" x2="1"><stop offset="0" stop-color="#5fe3dc"/><stop offset="1" stop-color="#c38ef3"/></linearGradient></defs><circle cx="120" cy="120" r="100" stroke="#efe7da"/><circle class="a" cx="120" cy="120" r="100"/><circle class="b" cx="120" cy="120" r="100"/></svg>
+      <div class="c"><div><b>3 000 €</b><span>= 1 fauteuil</span></div></div>
+    </div>
+    <div>
+      <span class="kick rv">Transparence</span>
+      <h2 class="serif rv d1" style="font-size:clamp(28px,3vw,42px);margin:12px 0 26px">Où va votre argent ?</h2>
+      <div class="fl">
+        <div class="rv"><span class="pc"><span class="dot" style="background:linear-gradient(#5fe3dc,#c38ef3)"></span>65 %</span><div><h3>Le fauteuil lui-même</h3><p>Composants, usinage du châssis, assemblage et stock de pièces de rechange pour le SAV.</p></div></div>
+        <div class="rv d1"><span class="pc"><span class="dot" style="background:var(--warm)"></span>35 %</span><div><h3>Certification & production locale</h3><p>Essais en laboratoire (EN 12184:2022), homologation ANPP et équipement de la future unité de fabrication en Algérie.</p></div></div>
+        <p class="legal rv d2">Votre contribution est un <strong>parrainage industriel / sponsoring</strong> : ce n'est ni un achat, ni un investissement financier, ni une prise de participation.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 8. PREUVES -->
+<section style="padding-top:0"><div class="wrap">
+  <div class="sh"><span class="kick rv">Un projet déjà concret</span><h2 class="serif rv d1">Ce n'est pas une idée. <em>C'est déjà en atelier.</em></h2><p class="rv d2">Développement technique abouti, première série en cours : 3 fauteuils finalisés, 6 en fabrication, 10 structures prêtes.</p></div>
+  <div class="gal">
+    <figure class="g1 rv"><img src="../assets/lot.jpg" alt="Série de fauteuils AKKAY-300"><figcaption>La première série</figcaption></figure>
+    <figure class="g2 rv d1"><img src="../assets/assemblage.jpg" alt="Assemblage en atelier"><figcaption>Assemblage en atelier</figcaption></figure>
+    <figure class="contain rv d2"><img src="../assets/chassis-3d.jpg" alt="Conception 3D"><figcaption>Conception 3D</figcaption></figure>
+    <figure class="rv d2"><img src="../assets/chassis-reel.jpg" alt="Châssis en acier"><figcaption>Châssis acier</figcaption></figure>
+    <figure class="rv d1"><img src="../assets/expo.jpg" alt="Présentation publique"><figcaption>Présenté au public</figcaption></figure>
+    <figure class="rv d2"><img src="../assets/action-1.jpg" alt="Essai sur route"><figcaption>Essais en extérieur</figcaption></figure>
+    <figure class="contain rv d3"><img src="../assets/arriere.jpg" alt="Vue arrière"><figcaption>Moteurs & batteries</figcaption></figure>
+    <figure class="rv d3"><img src="../assets/action-2.jpg" alt="En route"><figcaption>Sur le trottoir</figcaption></figure>
+  </div>
+</div></section>
+
+<!-- 9. PARTENAIRES + SOUTIENS -->
+<section style="padding-top:0"><div class="wrap">
+  <div class="sh c"><span class="kick rv">Sur le terrain</span><h2 class="serif rv d1">Des associations choisissent <em>les bénéficiaires.</em></h2></div>
+  <div class="parts">
+    <div class="pt rv"><img src="../assets/asimc.jpg" alt="ASIMC"><h3>ASIMC</h3><div class="city">Béjaïa</div><p>Soutien aux personnes atteintes d'infirmité motrice cérébrale.</p></div>
+    <div class="pt rv d1"><img src="../assets/kafel.jpg" alt="Kafel el Yatim"><h3>Kafel el Yatim</h3><div class="city">Bouira</div><p>Aide aux enfants orphelins ; une vingtaine d'enfants en situation de handicap déjà orientés.</p></div>
+    <div class="pt rv d2"><img src="../assets/coeurs.jpg" alt="Cœurs Cléments du Monde"><h3>Cœurs Cléments du Monde</h3><div class="city">Québec · Algérie</div><p>Association humanitaire qui a déjà reçu et distribué nos fauteuils.</p></div>
+  </div>
+  <div class="sup rv">
+    <div class="sp"><i>L</i><div><b>Latifa</b> a donné 50 €</div></div>
+    <div class="sp"><i>L</i><div><b>Lamia</b> <em>« Force à l'équipe et bon courage »</em></div></div>
+    <div class="sp"><i>♥</i><div><b>10 parrains</b> ont déjà donné</div></div>
+  </div>
+</div></section>
+
+<!-- 10. FAQ -->
+<section style="padding-top:0"><div class="wrap">
+  <div class="sh c"><span class="kick rv">Questions fréquentes</span><h2 class="serif rv d1">Vous vous demandez peut-être…</h2></div>
+  <div class="faq rv">
+    <details open><summary>Comment le fauteuil arrive-t-il au bénéficiaire ?</summary><p>Chaque fauteuil est remis gratuitement en main propre, en présence de l'association partenaire, avec reportage photo/vidéo. Notre atelier assure ensuite le suivi de maintenance.</p></details>
+    <details><summary>Est-ce un achat ou un investissement ?</summary><p>Non. INNOVALOGIE ne commercialise pas encore ses produits. Votre contribution est un parrainage industriel / sponsoring, sans contrepartie financière, action ni titre de créance.</p></details>
+    <details><summary>Pourquoi 3 000 € pour un fauteuil ?</summary><p>En attendant notre agrément industriel, les pièces sont achetées au prix fort sur le marché local (motoréducteurs 320 W, contrôleur Dynamic Controls, batteries 24 V 55 Ah). Le montant couvre aussi la certification et le SAV.</p></details>
+    <details><summary>Comment sont utilisés les fonds ?</summary><p>Environ 65 % pour les composants, l'assemblage et les pièces de rechange ; environ 35 % pour les essais EN 12184:2022, l'homologation ANPP et la future unité de production en Algérie.</p></details>
+    <details><summary>Le paiement est-il sécurisé ?</summary><p>Oui. Les dons passent par FundRazr, plateforme de collecte en ligne, par carte bancaire ou PayPal.</p></details>
+  </div>
+</div></section>
+
+<!-- 11. CTA FINAL -->
+<section class="final">
+  <img src="../assets/action-4.jpg" alt="">
+  <div class="wrap">
+    <span class="kick rv">Il ne manque plus que vous</span>
+    <h2 class="serif rv d1">Quelques minutes de votre soutien, <em>des années de liberté</em> pour eux.</h2>
+    <p class="rv d2">Premier objectif : 8 fauteuils. Ensuite, 41 personnes à équiper. Chaque parrain rapproche le prochain départ.</p>
+    <div class="row rv d3">
+      <a class="cta lg grad fz" href="#"><span>Je parraine maintenant</span> <svg class="heart" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.1 4.2 2.4h2c.6-1.3 2.1-2.4 4.2-2.4 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg></a>
+      <a class="alt" href="#paliers">Voir les paliers</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <a href="../"><img src="../assets/logo.png" alt="INNOVALOGIE"></a>
+  <span>© 2026 INNOVALOGIE · AKKAY-300 Made in Algeria · <a href="mailto:innovalogie@gmail.com">innovalogie@gmail.com</a></span>
+</div></footer>
+
+<div class="stick" id="stick"><div><b>Offrez la liberté de bouger</b>Parrainage dès 30 €</div><a class="cta fz" href="#"><span>Je parraine</span></a></div>
+
+<script>
+(()=>{
+/* ====== CONFIG ====== */
+const FUNDRAZR='https://fundrazr.com/92nOJf?ref=ab_74kXUta9lTJ74kXUta9lTJ';
+const VIDEO_SRC='';            // ex. '../assets/video-fondateur.mp4' — vide = emplacement réservé
+const RAISED=330, GOAL=24000, DONORS=10;
+/* ==================== */
+document.querySelectorAll('a.fz').forEach(a=>{a.href=FUNDRAZR;a.target='_blank';a.rel='noopener'});
+document.getElementById('raised').textContent=RAISED.toLocaleString('fr-FR')+' €';
+document.getElementById('donors').textContent=DONORS;
+const v=document.getElementById('vid'),ov=document.getElementById('vidov');
+ov.onclick=()=>{if(!VIDEO_SRC){ov.querySelector('.who').innerHTML='Vidéo du fondateur<span>Bientôt disponible</span>';return}
+ const el=document.createElement('video');el.src=VIDEO_SRC;el.controls=true;el.playsInline=true;el.poster='../assets/action-3.jpg';v.appendChild(el);v.classList.add('playing');el.play()};
+const top=document.getElementById('top'),st=document.getElementById('stick');
+addEventListener('scroll',()=>{top.classList.toggle('s',scrollY>10);st.classList.toggle('on',scrollY>620&&innerHeight+scrollY<document.body.scrollHeight-260)},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv,#donut').forEach(e=>io.observe(e));
+setTimeout(()=>document.getElementById('pbar').style.width=Math.max(2,RAISED/GOAL*100)+'%',600);
+document.addEventListener('contextmenu',e=>{if(e.target.tagName==='IMG'||e.target.tagName==='VIDEO')e.preventDefault()});
+})();
+</script>
+</body>
+</html>
