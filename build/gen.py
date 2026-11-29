@@ -35,7 +35,6 @@ def head(a, version):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>INNOVALOGIE</title>
 <meta name="description" content="INNOVALOGIE conçoit l'AKKAY-300, premier fauteuil roulant électrique de catégorie B Made in Algeria, développé selon la norme EN 12184:2022.">
-<meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="INNOVALOGIE — AKKAY-300, Made in Algeria">
 <meta property="og:image" content="{a}og.jpg">
 <link rel="icon" href="{a}favicon.png">
