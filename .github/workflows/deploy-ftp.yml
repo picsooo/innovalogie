@@ -16,15 +16,25 @@ jobs:
       - name: Récupérer le code
         uses: actions/checkout@v4
 
-      - name: Envoyer le site par FTP
+      - name: Tester la connexion au serveur FTP (port 21)
+        env:
+          HOST: ${{ secrets.FTP_SERVER }}
+        run: |
+          H="${HOST#ftp://}"; H="${H#ftps://}"; H="${H%%/*}"; H="${H%%:*}"
+          echo "Longueur du nom d'hôte : ${#H} caractères"
+          getent hosts "$H" || echo "⚠️ Nom d'hôte introuvable (DNS)"
+          timeout 15 bash -c "</dev/tcp/$H/21" && echo "✅ Port 21 joignable" || echo "❌ Port 21 injoignable depuis GitHub (pare-feu de l'hébergeur ?)"
+
+      - name: Envoyer le site par FTP (Plesk → httpdocs)
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftp
-          # dossier du site sur le serveur (secret FTP_DIR optionnel, sinon public_html)
-          server-dir: ${{ secrets.FTP_DIR || './public_html/' }}
+          port: 21
+          timeout: 120000
+          server-dir: ${{ secrets.FTP_DIR || './httpdocs/' }}
           exclude: |
             **/.git*
             **/.git*/**
