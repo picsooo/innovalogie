@@ -1,8 +1,8 @@
 name: Déploiement www.innovalogie.com (FTP)
 
+# Désactivé en automatique : le serveur icosnet bloque le FTP depuis GitHub.
+# Déploiement assuré par Plesk > Git (le serveur tire le repo). Lancement manuel possible.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 concurrency:
