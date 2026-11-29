@@ -21,9 +21,11 @@ jobs:
           HOST: ${{ secrets.FTP_SERVER }}
         run: |
           H="${HOST#ftp://}"; H="${H#ftps://}"; H="${H%%/*}"; H="${H%%:*}"
-          echo "Longueur du nom d'hôte : ${#H} caractères"
-          getent hosts "$H" || echo "⚠️ Nom d'hôte introuvable (DNS)"
-          timeout 15 bash -c "</dev/tcp/$H/21" && echo "✅ Port 21 joignable" || echo "❌ Port 21 injoignable depuis GitHub (pare-feu de l'hébergeur ?)"
+          [ "$H" != "$HOST" ] && echo "::warning::Le secret FTP_SERVER contient un préfixe/port/chemin : mettre seulement le nom d'hôte ou l'IP"
+          IP=$(getent hosts "$H" | awk '{print $1}' | head -1)
+          if [ -z "$IP" ]; then echo "::error::FTP_SERVER introuvable en DNS (vérifier l'orthographe du nom d'hôte)"; exit 1; fi
+          echo "::notice::FTP_SERVER résolu vers l'IP $IP"
+          if timeout 15 bash -c "</dev/tcp/$IP/21"; then echo "::notice::Port 21 joignable depuis GitHub"; else echo "::error::Port 21 injoignable depuis GitHub ($IP) : pare-feu de l'hébergeur ou FTP désactivé"; exit 1; fi
 
       - name: Envoyer le site par FTP (Plesk → httpdocs)
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
