@@ -41,7 +41,7 @@ def head(a, version):
 <link rel="icon" href="{a}favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?{fonts}&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{a}{css}">
+<link rel="stylesheet" href="{a}{css}?v=VER">
 </head>
 <body class="v-{version}">
 '''
@@ -65,7 +65,7 @@ def foot(base, a, don, slug, version, up):
     else:
         sw = f'<a href="{other}">Moderne</a><a class="on">Corporate</a>'
     links = ''.join(f'<li><a href="{base}{s + "/" if s else ""}">{n}</a></li>' for s, n in PAGES)
-    xp = f'<script src="{a}explode.js"></script>' if slug in ('akkay-300', '') else ''
+    xp = f'<script src="{a}explode.js?v=VER"></script>' if slug in ('akkay-300', '') else ''
     return f'''<footer><div class="wrap">
   <div class="fgrid">
     <div><img src="{a}logo.png" alt="INNOVALOGIE"><p>Startup d'ingénierie algérienne. Nous concevons l'AKKAY-300, premier fauteuil roulant électrique de catégorie B Made in Algeria.</p></div>
@@ -75,8 +75,7 @@ def foot(base, a, don, slug, version, up):
   </div>
   <div class="fbot"><span>© 2026 INNOVALOGIE — AKKAY-300 · Made in Algeria</span><span>Fauteuil conçu selon la norme EN 12184:2022 · homologation ANPP en cours</span></div>
 </div></footer>
-<div class="vswitch">{sw}</div>
-<script src="{a}site.js"></script>{xp}
+<script src="{a}site.js?v=VER"></script>{xp}
 </body>
 </html>
 '''
@@ -129,7 +128,7 @@ def ring():
     return '''<div class="ring rv"><svg viewBox="0 0 120 120"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#5fe3dc"/><stop offset="1" stop-color="#c38ef3"/></linearGradient></defs><circle class="bg" cx="60" cy="60" r="50"/><circle class="fg" cx="60" cy="60" r="50"/></svg><div><strong class="gt">60 %</strong><span class="muted">d'intégration locale</span></div></div>'''
 
 
-def cta_band(don, title='Dès 30 €, vous faites avancer un fauteuil.', btn='Parrainer un fauteuil'):
+def cta_band(don, title='Dès 10 €, vous faites avancer un fauteuil.', btn='Parrainer un fauteuil'):
     return f'''<section class="tight"><div class="wrap"><div class="cta-band rv"><div><span class="mono">Campagne de solidarité</span><h2 class="display" style="margin-top:14px">{title}</h2></div><a class="btn btn-p" href="{don}">{btn} {ARROW}</a></div></div></section>'''
 
 
@@ -143,9 +142,8 @@ def p_home(base, a, don):
       <p class="lead rv d2">L'AKKAY-300 est le premier fauteuil roulant électrique de catégorie B Made in Algeria : robuste, confortable, et réparable ici, avec des pièces disponibles localement.</p>
       <div class="ctas rv d3"><a class="btn btn-p" href="{base}akkay-300/">Découvrir l'AKKAY-300 {ARROW}</a><a class="btn btn-g" href="{don}">Soutenir la campagne</a></div>
       <div class="hero-stats">
-        <div class="hs rv d1"><strong class="gt" data-c="3">0</strong><span>fauteuils<br>finalisés</span></div>
-        <div class="hs rv d2"><strong class="gt" data-c="6">0</strong><span>en cours de<br>fabrication</span></div>
-        <div class="hs rv d3"><strong class="gt" data-c="10">0</strong><span>structures<br>prêtes</span></div>
+        <div class="hs rv d1"><strong class="gt" data-c="3">0</strong><span>fauteuils<br>livrés</span></div>
+        <div class="hs rv d2"><strong class="gt" data-c="7">0</strong><span>en cours de<br>fabrication</span></div>
       </div>
     </div>
     <div class="hero-prod rv d1">
@@ -254,7 +252,7 @@ def p_fab(base, a, don):
     tl = [('01', 'Conception 3D du châssis', 'Modélisation complète et architecture du produit selon les exigences de la norme BS EN 12184:2022.', ''),
           ('02', 'Prototypage du châssis', 'Passage du modèle à la structure physique en acier renforcé.', ''),
           ('03', 'Assemblage en atelier', 'Motorisation, électronique Dynamic Controls, batteries et assise : montage et réglages en atelier.', ''),
-          ('04', 'Première série', '3 fauteuils finalisés, 6 en cours de fabrication, 10 structures prêtes. Une première unité déjà remise sur le terrain.', ''),
+          ('04', 'Première série', '3 fauteuils livrés et 7 en cours de fabrication.', ''),
           ('05', 'Essais en laboratoire accrédité', 'Tests internationaux selon EN 12184:2022 pour valider sécurité et performances.', 'À venir'),
           ('06', 'Homologation ANPP', 'Dossier d’homologation officielle en Algérie.', 'À venir'),
           ('07', 'Unité de production locale', 'Équipement d’une unité de fabrication en Algérie, avec SAV et stock de pièces.', 'Objectif')]
@@ -262,10 +260,9 @@ def p_fab(base, a, don):
     return ph(base, 'Fabrication', 'Notre démarche', 'Une ingénierie <span class="gt">algérienne, de bout en bout.</span>',
               'De la conception 3D à l’assemblage en atelier, chaque étape est documentée. Objectif : une filière locale capable de concevoir, fabriquer et entretenir.') + f'''
 <section><div class="wrap">
-  <div class="g3" style="margin-bottom:80px">
-    <div class="card rv"><div class="num gt" data-c="3">0</div><h3>Fauteuils finalisés</h3><p>Prêts à être remis aux bénéficiaires.</p></div>
-    <div class="card rv d1"><div class="num gt" data-c="6">0</div><h3>En fabrication</h3><p>En cours d'assemblage dans notre atelier.</p></div>
-    <div class="card rv d2"><div class="num gt" data-c="10">0</div><h3>Structures prêtes</h3><p>Châssis disponibles pour la suite de la série.</p></div>
+  <div class="g2" style="margin-bottom:80px">
+    <div class="card rv"><div class="num gt" data-c="3">0</div><h3>Fauteuils livrés</h3><p>Déjà remis à leurs bénéficiaires.</p></div>
+    <div class="card rv d1"><div class="num gt" data-c="7">0</div><h3>En fabrication</h3><p>En cours d'assemblage dans notre atelier.</p></div>
   </div>
   {fab_steps(a)}
 </div></section>
@@ -300,7 +297,7 @@ def p_impact(base, a, don):
 <section class="tight"><div class="wrap">
   <div class="sh"><div><span class="mono rv">Comment ça marche</span><h2 class="display rv d1">Du parrain <span class="gt">au bénéficiaire.</span></h2></div></div>
   <div class="g3">
-    <div class="card rv"><div class="ic">{I['heart']}</div><h3>1. Vous parrainez</h3><p>De 30 € à 3 000 € (fauteuil complet), seul ou à plusieurs, via la plateforme FundRazr.</p></div>
+    <div class="card rv"><div class="ic">{I['heart']}</div><h3>1. Vous parrainez</h3><p>De 10 € à 3 000 € (fauteuil complet), seul ou à plusieurs, via la plateforme FundRazr.</p></div>
     <div class="card rv d1"><div class="ic">{I['tool']}</div><h3>2. Nous fabriquons</h3><p>Composants, usinage du châssis, assemblage et stock de pièces de rechange pour le SAV.</p></div>
     <div class="card rv d2"><div class="ic">{I['cam']}</div><h3>3. Remise filmée</h3><p>Le fauteuil est remis gratuitement en main propre, en présence de l'association, avec reportage photo/vidéo.</p></div>
   </div>
@@ -359,7 +356,7 @@ def p_contact(base, a, don):
   <div style="display:grid;gap:18px">
     <div class="card rv d1"><div class="ic">{I['mail']}</div><h3>E-mail</h3><p style="margin-bottom:14px">Réponse sous 48 h ouvrées.</p><a class="mail" href="mailto:innovalogie@gmail.com">innovalogie@gmail.com</a></div>
     <div class="card rv d2"><div class="ic">{I['pin']}</div><h3>Localisation</h3><p>Alger, Algérie</p></div>
-    <div class="card rv d3"><div class="ic">{I['heart']}</div><h3>Soutenir le projet</h3><p style="margin-bottom:18px">Parrainez un AKKAY-300 dès 30 €.</p><a class="btn btn-p" href="{don}">Parrainer {ARROW}</a></div>
+    <div class="card rv d3"><div class="ic">{I['heart']}</div><h3>Soutenir le projet</h3><p style="margin-bottom:18px">Parrainez un AKKAY-300 dès 10 €.</p><a class="btn btn-p" href="{don}">Parrainer {ARROW}</a></div>
   </div>
 </div></section>
 <section class="tight"><div class="wrap" style="max-width:900px">
@@ -376,7 +373,7 @@ def p_contact(base, a, don):
 
 BUILD = {'': p_home, 'akkay-300': p_akkay, 'fabrication': p_fab, 'impact': p_impact, 'a-propos': p_about, 'contact': p_contact}
 
-for version, prefix in (('m', ''), ('c', 'corporate')):
+for version, prefix in (('c', ''),):
     for slug, fn in BUILD.items():
         parts = [p for p in (prefix, slug) if p]
         depth = len(parts)
@@ -387,5 +384,6 @@ for version, prefix in (('m', ''), ('c', 'corporate')):
         html = head(a, version) + nav(base, a, don, slug) + fn(base, a, don) + foot(base, a, don, slug, version, up)
         out = os.path.join(ROOT, *parts, 'index.html')
         os.makedirs(os.path.dirname(out), exist_ok=True)
+        html = html.replace('VER', '20261129')
         open(out, 'w', encoding='utf-8').write(html)
         print('ok', out.replace(ROOT, ''))
