@@ -73,6 +73,7 @@ def foot(base, a, don, slug, version, up):
     <div><h5>Contact</h5><ul><li><a href="mailto:innovalogie@gmail.com">innovalogie@gmail.com</a></li><li>Alger, Algérie</li></ul></div>
   </div>
   <div class="fbot"><span>© 2026 INNOVALOGIE — AKKAY-300 · Made in Algeria</span><span>Norme EN 12184:2022 (catégorie B) en cours d'obtention · homologation ANPP en cours</span></div>
+  <div class="wm-credit">Made with <span class="wm-heart">♥</span> by <a href="https://webminds.dz" target="_blank" rel="noopener">Webminds</a></div><style>.wm-credit{{text-align:center;font-size:13px;opacity:.75;padding:14px 0 4px;letter-spacing:.02em}}.wm-credit a{{font-weight:700;text-decoration:none;color:inherit;border-bottom:1px solid currentColor}}.wm-credit a:hover{{opacity:.8}}.wm-heart{{color:#e5484d;display:inline-block;animation:wmb 1.4s ease-in-out infinite}}@keyframes wmb{{0%,100%{{transform:scale(1)}}50%{{transform:scale(1.25)}}}}</style>
 </div></footer>
 <script src="{a}site.js?v=VER"></script>{xp}
 </body>
