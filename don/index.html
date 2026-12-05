@@ -238,6 +238,28 @@ footer img{height:24px;width:auto;filter:brightness(.85)}
 @media(max-width:760px){.stick{display:flex}.top .cta{display:none}}
 
 
+
+/* premier fauteuil livré */
+.first{padding:20px 0 110px}
+.first-g{display:grid;grid-template-columns:.7fr 1.3fr;gap:60px;align-items:center}
+.first-ph{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:3/4;max-width:360px;justify-self:center;width:100%;box-shadow:0 30px 60px -30px rgba(17,26,43,.45)}
+.first-ph img{width:100%;height:100%;object-fit:cover}
+.first-ph figcaption{position:absolute;left:14px;bottom:14px;display:flex;align-items:center;gap:8px;background:rgba(255,253,249,.95);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:800}
+.dot-ok{width:10px;height:10px;border-radius:50%;background:#2fb67c;box-shadow:0 0 0 4px rgba(47,182,124,.2)}
+.first h2{font-size:clamp(32px,4vw,52px);margin:14px 0 16px}
+.first p{color:var(--ink2);font-size:18px;max-width:600px}
+.ser{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin:30px 0 14px;max-width:600px}
+.ser-c{aspect-ratio:1/1.15;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:11px;font-weight:800;border:1.5px solid var(--line);background:var(--card);color:var(--muted)}
+.ser-c svg{width:56%;height:auto}
+.ser-c.done{background:#2fb67c;border-color:#2fb67c;color:#fff}
+.ser-c.wip{border-color:var(--cyan);color:#139e97;background:#effaf9;animation:wipp 2s ease-in-out infinite}
+@keyframes wipp{50%{box-shadow:0 0 0 5px rgba(63,207,199,.18)}}
+.ser-c.todo{border-style:dashed;opacity:.75}
+.ser-l{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;font-weight:700;color:var(--ink2);margin-bottom:28px}
+.ser-l span{display:flex;align-items:center;gap:7px}
+.ser-l i{width:12px;height:12px;border-radius:4px;display:inline-block}
+.l-done{background:#2fb67c}.l-wip{background:#effaf9;border:1.5px solid var(--cyan)}.l-todo{border:1.5px dashed var(--muted)}
+@media(max-width:860px){.first-g{grid-template-columns:1fr;gap:34px}.first-ph{max-width:300px}.ser{grid-template-columns:repeat(4,1fr)}}
 .rv{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
 .rv.in{opacity:1;transform:none}
 .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
@@ -285,6 +307,20 @@ footer img{height:24px;width:auto;filter:brightness(.85)}
     </div>
   </div>
 </div></header>
+
+
+<!-- 1b. PREMIER FAUTEUIL LIVRÉ -->
+<section class="first" id="livre"><div class="wrap first-g">
+  <figure class="first-ph rv"><img src="../assets/livraison-1.jpg" alt="Remise du premier fauteuil à son bénéficiaire"><figcaption><span class="dot-ok"></span>Fauteuil n°1 · livré</figcaption></figure>
+  <div>
+    <span class="kick rv">Déjà sur le terrain</span>
+    <h2 class="serif rv d1">Le premier fauteuil <em>a été livré.</em></h2>
+    <p class="rv d2">En décembre, nous avons lancé une première série de 8 fauteuils. Le premier a déjà été remis gratuitement à son bénéficiaire. Deux autres sont en cours de fabrication dans notre atelier. Les cinq suivants n'attendent plus que vos parrainages.</p>
+    <div class="ser rv d2"><div class="ser-c done" title="Fauteuil n°1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1.6"/><path d="M11 7.5v6h5l2.5 5"/><path d="M8.5 10.5a5.5 5.5 0 105.6 7.2"/></svg><b>n°1</b></div><div class="ser-c wip" title="Fauteuil n°2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1.6"/><path d="M11 7.5v6h5l2.5 5"/><path d="M8.5 10.5a5.5 5.5 0 105.6 7.2"/></svg><b>n°2</b></div><div class="ser-c wip" title="Fauteuil n°3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1.6"/><path d="M11 7.5v6h5l2.5 5"/><path d="M8.5 10.5a5.5 5.5 0 105.6 7.2"/></svg><b>n°3</b></div><div class="ser-c todo" title="Fauteuil n°4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1.6"/><path d="M11 7.5v6h5l2.5 5"/><path d="M8.5 10.5a5.5 5.5 0 105.6 7.2"/></svg><b>n°4</b></div><div class="ser-c todo" title="Fauteuil n°5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1.6"/><path d="M11 7.5v6h5l2.5 5"/><path d="M8.5 10.5a5.5 5.5 0 105.6 7.2"/></svg><b>n°5</b></div><div class="ser-c todo" title="Fauteuil n°6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1.6"/><path d="M11 7.5v6h5l2.5 5"/><path d="M8.5 10.5a5.5 5.5 0 105.6 7.2"/></svg><b>n°6</b></div><div class="ser-c todo" title="Fauteuil n°7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1.6"/><path d="M11 7.5v6h5l2.5 5"/><path d="M8.5 10.5a5.5 5.5 0 105.6 7.2"/></svg><b>n°7</b></div><div class="ser-c todo" title="Fauteuil n°8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1.6"/><path d="M11 7.5v6h5l2.5 5"/><path d="M8.5 10.5a5.5 5.5 0 105.6 7.2"/></svg><b>n°8</b></div></div>
+    <div class="ser-l rv d3"><span><i class="l-done"></i>1 livré</span><span><i class="l-wip"></i>2 en fabrication</span><span><i class="l-todo"></i>5 à financer</span></div>
+    <a class="cta fz rv d3" data-amount="10" href="#"><span>Je finance le fauteuil n°4</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</div></section>
 
 <!-- 2. LE PROBLÈME -->
 <section class="prob"><div class="wrap">
