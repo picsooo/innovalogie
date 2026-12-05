@@ -479,7 +479,7 @@ footer img{height:24px;width:auto;filter:brightness(.85)}
 const FUNDRAZR='https://fundrazr.com/92nOJf?ref=ab_74kXUta9lTJ74kXUta9lTJ';
 const VIDEO_SRC='../assets/video-fondateur.mp4';
 let RAISED=350, GOAL=24000, DONORS=11; /* valeurs de secours, mises à jour en direct ci-dessous */
-const STATS='https://innovalogie-dz.vercel.app/api/fundrazr';
+const STATS='https://innovalogie-dz.vercel.app/api/fundrazr/';
 /* ==================== */
 const PAY=a=>'https://fundrazr.com/campaigns/92nOJf/pay?'+(a?'amount='+a+'&':'')+'ref=ab_74kXUta9lTJ74kXUta9lTJ';
 document.querySelectorAll('a.fz').forEach(a=>{a.href=PAY(a.dataset.amount||'');a.target='_blank';a.rel='noopener'});
