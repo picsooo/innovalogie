@@ -72,6 +72,20 @@ def add_common(soup, lang, page):
         top.find('a', class_='cta').insert_before(sw)
     soup.body.append(BeautifulSoup(SW_JS.replace('<script>', '<script data-sw>'), 'html.parser'))
 
+CRUMB = {
+ 'en': {'À propos':'About','Fabrication':'Manufacturing','Impact':'Impact','Contact':'Contact'},
+ 'ar': {'À propos':'من نحن','Fabrication':'التصنيع','Impact':'الأثر','Contact':'اتصل بنا'},
+ 'de': {'À propos':'Über uns','Fabrication':'Fertigung','Impact':'Wirkung','Contact':'Kontakt'},
+ 'es': {'À propos':'Quiénes somos','Fabrication':'Fabricación','Impact':'Impacto','Contact':'Contacto'},
+ 'pt': {'À propos':'Sobre nós','Fabrication':'Fabrico','Impact':'Impacto','Contact':'Contacto'},
+}
+def fix_crumb(soup, lang):
+    for c in soup.select('.crumb'):
+        for t in c.find_all(string=True, recursive=False):
+            x = t.strip(' /')
+            if x in CRUMB.get(lang, {}):
+                t.replace_with(' / ' + CRUMB[lang][x])
+
 def translate(soup, tr, miss):
     for el in units(soup):
         h, saved = protect(el)
@@ -117,6 +131,9 @@ def main():
             if lang != 'fr':
                 miss = {}
                 translate(soup, tr, miss)
+                fix_crumb(soup, lang)
+                from bs4 import Comment
+                for c in soup.find_all(string=lambda t: isinstance(t, Comment)): c.extract()
                 if miss: miss_all.setdefault(lang, {}).update(miss)
                 fix_paths(soup)
                 soup.html['lang'] = lang
