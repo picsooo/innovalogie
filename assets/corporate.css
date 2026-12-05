@@ -156,3 +156,5 @@ footer{background:var(--navy);color:#dfe6ef;border:0;margin-top:80px}
 .hero-p .hero-stats{grid-template-columns:repeat(4,auto)!important}
 .hero-p .hs{padding-right:24px!important;margin-right:24px!important}
 @media(max-width:560px){.hero-p .hero-stats{grid-template-columns:repeat(2,auto)!important;row-gap:18px}.hero-p .hs:nth-child(2){border-right:0}}
+.cnote{display:block;margin-top:10px;text-align:right;font-size:13px;color:#9fb0c6;font-weight:500}
+@media(max-width:900px){.cnote{text-align:left}}

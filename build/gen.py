@@ -194,7 +194,7 @@ def p_home(base, a, don):
     <h2 class="display">Ensemble, redonnons de <span class="gt">l'autonomie.</span></h2>
     <p>Chaque fauteuil parrainé est remis gratuitement à un bénéficiaire identifié avec nos associations partenaires, avec reportage photo/vidéo de la remise.</p>
     <a class="btn btn-p" href="{don}">Parrainer un fauteuil {ARROW}</a>{partners_chips(a)}</div>
-  <div><div class="counter gt" data-c="41">0</div><span>personnes à mobilité réduite<br>à équiper</span></div>
+  <div><div class="counter gt" data-c="41">0</div><span>personnes à mobilité réduite à équiper<br>au cours des trois prochains mois</span><small class="cnote">Nous avons commencé par 8 fauteuils en décembre.</small></div>
 </div></div></section>
 {cta_band(don, 'Associations, institutions, partenaires : parlons-en.', 'Nous contacter').replace(don, base + 'contact/').replace('Campagne de solidarité', 'Contact')}
 '''
@@ -295,7 +295,7 @@ def p_impact(base, a, don):
   <img src="{a}action-2.jpg" alt="">
   <div><span class="mono" style="color:#c9d1e0">Objectif</span><h2 class="display">Premier palier : 8 fauteuils. <span class="gt">Puis 41.</span></h2>
   <p>Se déplacer librement, retrouver l'école ou sa communauté, gagner en autonomie et soulager les familles et les aidants.</p><a class="btn btn-p" href="{don}">Parrainer un fauteuil {ARROW}</a></div>
-  <div><div class="counter gt" data-c="41">0</div><span>fauteuils AKKAY-300<br>à déployer</span></div>
+  <div><div class="counter gt" data-c="41">0</div><span>fauteuils AKKAY-300 à déployer<br>au cours des trois prochains mois</span><small class="cnote">Nous avons commencé par 8 fauteuils en décembre.</small></div>
 </div></div></section>
 <section class="tight"><div class="wrap">
   <div class="sh"><div><span class="mono rv">Comment ça marche</span><h2 class="display rv d1">Du parrain <span class="gt">au bénéficiaire.</span></h2></div></div>
