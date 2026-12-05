@@ -141,8 +141,10 @@ def p_home(base, a, don):
       <p class="lead rv d2">L'AKKAY-300 est le premier fauteuil roulant électrique de catégorie B Made in Algeria : robuste, confortable, et réparable ici, avec des pièces disponibles localement.</p>
       <div class="ctas rv d3"><a class="btn btn-p" href="{base}akkay-300/">Découvrir l'AKKAY-300 {ARROW}</a><a class="btn btn-g" href="{don}">Soutenir la campagne</a></div>
       <div class="hero-stats">
-        <div class="hs rv d1"><strong class="gt" data-c="3">0</strong><span>fauteuils<br>livrés</span></div>
-        <div class="hs rv d2"><strong class="gt" data-c="7">0</strong><span>en cours de<br>fabrication</span></div>
+        <div class="hs rv d1"><strong class="gt" data-c="8">0</strong><span>fauteuils<br>au total</span></div>
+        <div class="hs rv d2"><strong class="gt" data-c="1">0</strong><span>fauteuil<br>livré</span></div>
+        <div class="hs rv d3"><strong class="gt" data-c="2">0</strong><span>en cours de<br>fabrication</span></div>
+        <div class="hs rv d3"><strong class="gt" data-c="5">0</strong><span>restent<br>à lancer</span></div>
       </div>
     </div>
     <div class="hero-prod rv d1">
@@ -251,7 +253,7 @@ def p_fab(base, a, don):
     tl = [('01', 'Conception 3D du châssis', 'Modélisation complète et architecture du produit selon les exigences de la norme BS EN 12184:2022.', ''),
           ('02', 'Prototypage du châssis', 'Passage du modèle à la structure physique en acier renforcé.', ''),
           ('03', 'Assemblage en atelier', 'Motorisation, électronique Dynamic Controls, batteries et assise : montage et réglages en atelier.', ''),
-          ('04', 'Première série', '3 fauteuils livrés et 7 en cours de fabrication.', ''),
+          ('04', 'Première série', 'Série de 8 fauteuils : 1 livré, 2 en cours de fabrication, 5 restent à lancer.', ''),
           ('05', 'Essais en laboratoire accrédité', 'Tests internationaux selon EN 12184:2022 pour valider sécurité et performances.', 'À venir'),
           ('06', 'Homologation ANPP', 'Dossier d’homologation officielle en Algérie.', 'À venir'),
           ('07', 'Unité de production locale', 'Équipement d’une unité de fabrication en Algérie, avec SAV et stock de pièces.', 'Objectif')]
@@ -259,9 +261,11 @@ def p_fab(base, a, don):
     return ph(base, 'Fabrication', 'Notre démarche', 'Une ingénierie <span class="gt">algérienne, de bout en bout.</span>',
               'De la conception 3D à l’assemblage en atelier, chaque étape est documentée. Objectif : une filière locale capable de concevoir, fabriquer et entretenir.') + f'''
 <section><div class="wrap">
-  <div class="g2" style="margin-bottom:80px">
-    <div class="card rv"><div class="num gt" data-c="3">0</div><h3>Fauteuils livrés</h3><p>Déjà remis à leurs bénéficiaires.</p></div>
-    <div class="card rv d1"><div class="num gt" data-c="7">0</div><h3>En fabrication</h3><p>En cours d'assemblage dans notre atelier.</p></div>
+  <div class="g4" style="margin-bottom:80px">
+    <div class="card rv"><div class="num gt" data-c="8">0</div><h3>Fauteuils au total</h3><p>La première série de l'AKKAY-300.</p></div>
+    <div class="card rv d1"><div class="num gt" data-c="1">0</div><h3>Livré</h3><p>Déjà remis à son bénéficiaire.</p></div>
+    <div class="card rv d2"><div class="num gt" data-c="2">0</div><h3>En fabrication</h3><p>En cours d'assemblage dans notre atelier.</p></div>
+    <div class="card rv d3"><div class="num gt" data-c="5">0</div><h3>Restent à lancer</h3><p>Leur fabrication dépend des parrainages.</p></div>
   </div>
   {fab_steps(a)}
 </div></section>
@@ -383,6 +387,6 @@ for version, prefix in (('c', ''),):
         html = head(a, version) + nav(base, a, don, slug) + fn(base, a, don) + foot(base, a, don, slug, version, up)
         out = os.path.join(ROOT, *parts, 'index.html')
         os.makedirs(os.path.dirname(out), exist_ok=True)
-        html = html.replace('VER', '20261129')
+        html = html.replace('VER', '20261205')
         open(out, 'w', encoding='utf-8').write(html)
         print('ok', out.replace(ROOT, ''))

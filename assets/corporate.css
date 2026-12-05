@@ -1,4 +1,4 @@
-@import url("modern.css?v=20261129");
+@import url("modern.css?v=20261205");
 /* ===== INNOVALOGIE — version Corporate (blanche) ===== */
 :root{--bg:#ffffff;--bg2:#f4f6f9;--bg3:#eaeef4;--line:#e2e7ee;--line2:#cfd7e2;--text:#0d1b2e;--muted:#5a6779;--soft:#33435a;--cyan:#139e97;--lilac:#7b55c7;--navy:#0d1b2e;--teal:#139e97;
 --grad:linear-gradient(100deg,#139e97,#7b55c7);--r:10px;--fh:Archivo,sans-serif;--fb:'IBM Plex Sans',system-ui,sans-serif;--fm:'IBM Plex Mono',monospace;
@@ -152,3 +152,7 @@ footer{background:var(--navy);color:#dfe6ef;border:0;margin-top:80px}
 .hero-prod{max-height:620px;aspect-ratio:1/1.05}
 .hero-prod img{position:absolute!important;top:7%!important;left:50%!important;translate:-50% 0;height:82%!important;width:auto!important;max-width:88%!important;object-fit:contain}
 @media(max-width:900px){.hero-p .hero-grid{grid-template-columns:1fr!important}.hero-prod{max-height:none;max-width:460px}}
+/* 4 chiffres dans le hero */
+.hero-p .hero-stats{grid-template-columns:repeat(4,auto)!important}
+.hero-p .hs{padding-right:24px!important;margin-right:24px!important}
+@media(max-width:560px){.hero-p .hero-stats{grid-template-columns:repeat(2,auto)!important;row-gap:18px}.hero-p .hs:nth-child(2){border-right:0}}
