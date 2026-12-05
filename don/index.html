@@ -318,7 +318,7 @@ footer img{height:24px;width:auto;filter:brightness(.85)}
 </div>
 </div>
 <div class="pcard">
-<div><b id="raised">330 €</b> <span class="m">collectés · <span id="donors">10</span> parrains</span></div>
+<div><b id="raised">350 €</b> <span class="m">collectés · <span id="donors">11</span> parrains</span></div>
 <div class="stg"><strong>Palier 1 : 24 000 €</strong>8 fauteuils</div>
 <div class="bar"><i id="pbar"></i></div>
 </div>
@@ -445,7 +445,7 @@ footer img{height:24px;width:auto;filter:brightness(.85)}
 <div class="sup rv">
 <div class="sp"><i>L</i><div><b>Latifa</b> a donné 50 €</div></div>
 <div class="sp"><i>L</i><div><b>Lamia</b> <em>« Force à l'équipe et bon courage »</em></div></div>
-<div class="sp"><i>♥</i><div><b>10 parrains</b> ont déjà donné</div></div>
+<div class="sp"><i>♥</i><div><b>11 parrains</b> ont déjà donné</div></div>
 </div>
 </div></section>
 <!-- 10. FAQ -->
@@ -483,12 +483,20 @@ footer img{height:24px;width:auto;filter:brightness(.85)}
 /* ====== CONFIG ====== */
 const FUNDRAZR='https://fundrazr.com/92nOJf?ref=ab_74kXUta9lTJ74kXUta9lTJ';
 const VIDEO_SRC='../assets/video-fondateur.mp4';
-const RAISED=330, GOAL=24000, DONORS=10;
+let RAISED=350, GOAL=24000, DONORS=11; /* valeurs de secours, mises à jour en direct ci-dessous */
+const STATS='https://innovalogie-dz.vercel.app/api/fundrazr';
 /* ==================== */
 const PAY=a=>'https://fundrazr.com/campaigns/92nOJf/pay?'+(a?'amount='+a+'&':'')+'ref=ab_74kXUta9lTJ74kXUta9lTJ';
 document.querySelectorAll('a.fz').forEach(a=>{a.href=PAY(a.dataset.amount||'');a.target='_blank';a.rel='noopener'});
-document.getElementById('raised').textContent=RAISED.toLocaleString('fr-FR')+' €';
-document.getElementById('donors').textContent=DONORS;
+const LOC=document.documentElement.lang||'fr';
+function paint(){
+ document.getElementById('raised').textContent=RAISED.toLocaleString(LOC)+' €';
+ document.getElementById('donors').textContent=DONORS;
+ document.querySelectorAll('.sp b').forEach(b=>{const t=b.firstChild;if(t&&t.nodeType===3&&/^\s*\d+/.test(t.nodeValue))t.nodeValue=t.nodeValue.replace(/\d+/,DONORS)});
+ const pb=document.getElementById('pbar');if(pb.style.width)pb.style.width=Math.max(2,RAISED/GOAL*100)+'%';
+}
+paint();
+fetch(STATS,{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.raised>=0){RAISED=d.raised;DONORS=d.donors;GOAL=d.goal||GOAL;paint()}}).catch(()=>{});
 const v=document.getElementById('vid'),ov=document.getElementById('vidov');
 ov.onclick=()=>{if(!VIDEO_SRC){ov.querySelector('.who').innerHTML='Vidéo du fondateur<span>Bientôt disponible</span>';return}
  const el=document.createElement('video');el.src=VIDEO_SRC;el.controls=true;el.playsInline=true;el.poster='../assets/video-poster.jpg';v.appendChild(el);v.classList.add('playing');el.play()};
