@@ -27,3 +27,20 @@
   document.addEventListener('dragstart', e => { if (e.target.tagName === 'IMG') e.preventDefault(); });
   document.addEventListener('keydown', e => { const k = e.key.toLowerCase(); if (e.key === 'F12' || ((e.ctrlKey || e.metaKey) && ['s', 'u', 'p'].includes(k)) || ((e.ctrlKey || e.metaKey) && e.shiftKey && ['i', 'j', 'c'].includes(k))) e.preventDefault(); });
 })();
+/* slider accueil */
+(() => {
+  const r = document.getElementById('hslider'); if (!r) return;
+  const sl = [...r.querySelectorAll('.hs-slide')], dots = [...r.querySelectorAll('.hs-dots button')];
+  let i = 0, tm;
+  const stopVids = () => sl.forEach(s => { const v = s.querySelector('video'); if (v) { v.pause(); v.controls = false; s.classList.remove('playing'); } });
+  const go = n => { stopVids(); i = (n + sl.length) % sl.length; sl.forEach((s, k) => s.classList.toggle('on', k === i)); dots.forEach((d, k) => d.classList.toggle('on', k === i)); };
+  const auto = () => { clearInterval(tm); tm = setInterval(() => go(i + 1), 6500); };
+  r.querySelectorAll('.hs-arr').forEach(b => b.onclick = () => { go(i + +b.dataset.d); auto(); });
+  dots.forEach((d, k) => d.onclick = () => { go(k); auto(); });
+  sl.forEach(s => { const v = s.querySelector('video'), p = s.querySelector('.hs-play'); if (!v) return;
+    p.onclick = () => { clearInterval(tm); s.classList.add('playing'); v.controls = true; v.play(); };
+    v.addEventListener('ended', () => { s.classList.remove('playing'); v.controls = false; auto(); }); });
+  let x0 = null; r.addEventListener('touchstart', e => x0 = e.touches[0].clientX, { passive: true });
+  r.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50 && !sl[i].classList.contains('playing')) { go(i + (dx < 0 ? 1 : -1)); auto(); } x0 = null; });
+  auto();
+})();
