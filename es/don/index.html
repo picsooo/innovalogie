@@ -499,5 +499,5 @@ setTimeout(()=>document.getElementById('pbar').style.width=Math.max(2,RAISED/GOA
 document.addEventListener('contextmenu',e=>{if(e.target.tagName==='IMG'||e.target.tagName==='VIDEO')e.preventDefault()});
 })();
 </script>
-<script data-sw="">document.querySelectorAll('.langsw>button').forEach(b=>{b.onclick=e=>{e.stopPropagation();b.parentElement.classList.toggle('open')}});document.addEventListener('click',()=>document.querySelectorAll('.langsw').forEach(x=>x.classList.remove('open')));</script></body>
+<script data-sw="">document.querySelectorAll('.langsw li a').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('innolang',a.getAttribute('hreflang'))}catch(e){}}));document.querySelectorAll('.langsw>button').forEach(b=>{b.onclick=e=>{e.stopPropagation();b.parentElement.classList.toggle('open')}});document.addEventListener('click',()=>document.querySelectorAll('.langsw').forEach(x=>x.classList.remove('open')));</script></body>
 </html>

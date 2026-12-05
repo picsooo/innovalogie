@@ -42,7 +42,7 @@ SW_CSS = '''<style>
 .top .langsw{margin-inline-start:auto;margin-inline-end:12px}
 @media(max-width:980px){.nav .langsw{margin-inline-end:4px}}
 </style>'''
-SW_JS = '''<script>document.querySelectorAll('.langsw>button').forEach(b=>{b.onclick=e=>{e.stopPropagation();b.parentElement.classList.toggle('open')}});document.addEventListener('click',()=>document.querySelectorAll('.langsw').forEach(x=>x.classList.remove('open')));</script>'''
+SW_JS = '''<script>document.querySelectorAll('.langsw li a').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('innolang',a.getAttribute('hreflang'))}catch(e){}}));document.querySelectorAll('.langsw>button').forEach(b=>{b.onclick=e=>{e.stopPropagation();b.parentElement.classList.toggle('open')}});document.addEventListener('click',()=>document.querySelectorAll('.langsw').forEach(x=>x.classList.remove('open')));</script>'''
 GLOBE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg>'
 
 def page_url(lang, page):
@@ -54,11 +54,15 @@ def switcher(lang, page):
     items = ''.join(f'<li><a href="{page_url(l, page)}" hreflang="{l}" lang="{l}"{" class=on" if l == lang else ""}>{n}<span>{c}</span></a></li>' for l, c, n in LANGS)
     return f'<div class="langsw" id="langsw"><button type="button" aria-label="Langue / Language">{GLOBE}{code}</button><ul>{items}</ul></div>'
 
+REDIR = '''<script data-sw>(function(){try{var q=new URLSearchParams(location.search),f=q.get('lang');if(f){localStorage.setItem('innolang',f)}var L=f||localStorage.getItem('innolang');if(!L){L=((navigator.languages&&navigator.languages[0])||navigator.language||'fr').slice(0,2).toLowerCase();if(['fr','ar','en','de','es','pt'].indexOf(L)<0)L='en'}if(L!=='fr'&&['ar','en','de','es','pt'].indexOf(L)>-1){location.replace('/'+L+location.pathname+location.search+location.hash)}}catch(e){}})();</script>'''
+
 def add_common(soup, lang, page):
     head = soup.head
     for old in soup.select('#langsw, style[data-sw], script[data-sw], link[data-hreflang]'):
         old.decompose()
     head.append(BeautifulSoup(SW_CSS.replace('<style>', '<style data-sw>'), 'html.parser'))
+    if lang == 'fr':
+        head.insert(0, BeautifulSoup(REDIR, 'html.parser'))
     for l, _, _ in LANGS + [('x-default', '', '')]:
         href = 'https://www.innovalogie.com' + page_url('fr' if l == 'x-default' else l, page)
         head.append(BeautifulSoup(f'<link data-hreflang rel="alternate" hreflang="{l}" href="{href}">', 'html.parser'))
