@@ -318,7 +318,7 @@ html[dir=rtl] .xp-ui input{direction:ltr}
 <div class="vidcol rv d1">
 
 <div class="vid" id="vid">
-<img alt="" class="poster" src="../../assets/video-poster.jpg"/>
+<img alt="" class="poster" src="../../assets/video-poster-ar.jpg"/>
 <span class="badge">▶ رسالة المؤسّس</span>
 <div class="ov" id="vidov">
 <div class="play"><svg fill="currentColor" viewbox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"></path></svg></div>
@@ -490,7 +490,7 @@ html[dir=rtl] .xp-ui input{direction:ltr}
 (()=>{
 /* ====== CONFIG ====== */
 const FUNDRAZR='https://fundrazr.com/92nOJf?ref=ab_74kXUta9lTJ74kXUta9lTJ';
-const VIDEO_SRC='../assets/video-fondateur.mp4';
+const VIDEO_SRC='../assets/video-fondateur-ar.mp4';
 const RAISED=330, GOAL=24000, DONORS=10;
 /* ==================== */
 const PAY=a=>'https://fundrazr.com/campaigns/92nOJf/pay?'+(a?'amount='+a+'&':'')+'ref=ab_74kXUta9lTJ74kXUta9lTJ';
@@ -499,7 +499,7 @@ document.getElementById('raised').textContent=RAISED.toLocaleString('fr-FR')+' �
 document.getElementById('donors').textContent=DONORS;
 const v=document.getElementById('vid'),ov=document.getElementById('vidov');
 ov.onclick=()=>{if(!VIDEO_SRC){ov.querySelector('.who').innerHTML='Vidéo du fondateur<span>Bientôt disponible</span>';return}
- const el=document.createElement('video');el.src=VIDEO_SRC;el.controls=true;el.playsInline=true;el.poster='../assets/video-poster.jpg';v.appendChild(el);v.classList.add('playing');el.play()};
+ const el=document.createElement('video');el.src=VIDEO_SRC;el.controls=true;el.playsInline=true;el.poster='../assets/video-poster-ar.jpg';v.appendChild(el);v.classList.add('playing');el.play()};
 
 const lv=document.getElementById('livV'),lf=document.getElementById('liv');
 if(lv){

@@ -145,7 +145,10 @@ def main():
             add_common(soup, lang, page)
             out = src if lang == 'fr' else os.path.join(ROOT, lang, page)
             os.makedirs(os.path.dirname(out), exist_ok=True)
-            open(out, 'w', encoding='utf-8').write(str(soup))
+            html = str(soup)
+            if lang == 'ar' and os.path.exists(os.path.join(ROOT, 'assets', 'video-fondateur-ar.mp4')):
+                html = html.replace('video-fondateur.mp4', 'video-fondateur-ar.mp4').replace('video-poster.jpg', 'video-poster-ar.jpg')
+            open(out, 'w', encoding='utf-8').write(html)
     for l, m in miss_all.items():
         print('MANQUANT', l, len(m))
         for k, v in list(m.items())[:15]: print('  ', k, v[:90])
