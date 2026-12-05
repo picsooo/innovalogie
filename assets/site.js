@@ -34,7 +34,7 @@
   let i = 0, tm;
   const stopVids = () => sl.forEach(s => { const v = s.querySelector('video'); if (v) { v.pause(); v.controls = false; s.classList.remove('playing'); } });
   const go = n => { stopVids(); i = (n + sl.length) % sl.length; sl.forEach((s, k) => s.classList.toggle('on', k === i)); dots.forEach((d, k) => d.classList.toggle('on', k === i)); };
-  const auto = () => { clearInterval(tm); tm = setInterval(() => go(i + 1), 6500); };
+  const auto = () => { clearInterval(tm); tm = setInterval(() => go(i + 1), 5000); };
   r.querySelectorAll('.hs-arr').forEach(b => b.onclick = () => { go(i + +b.dataset.d); auto(); });
   dots.forEach((d, k) => d.onclick = () => { go(k); auto(); });
   sl.forEach(s => { const v = s.querySelector('video'), p = s.querySelector('.hs-play'); if (!v) return;

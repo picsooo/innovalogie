@@ -23,6 +23,7 @@ def restore(html, saved):
     return html
 def is_unit(el):
     if el.name not in TEXT: return False
+    if el.find_parent(class_='langsw') or 'langsw' in (el.get('class') or []): return False
     if el.find_parent(['script','style','svg','select']) and el.name!='option': return False
     for d in el.descendants:
         if getattr(d,'name',None) and d.name not in INLINE and not d.find_parent('svg') and d.name not in ('path','circle','rect','line','g','defs','linearGradient','stop','polyline','polygon'):

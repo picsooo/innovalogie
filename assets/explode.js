@@ -34,6 +34,7 @@
     { id: 'tip', n: 'Anti-bascule', d: 'Roulettes de sécurité', v: [-150, 70, 40], c: [175, 530],
       g: `<path class="st" d="M228 412 L180 520"/><circle class="tire" cx="176" cy="530" r="16"/><circle class="hub" cx="176" cy="530" r="5"/>` },
   ];
+  if (window.XP_T) P.forEach((p, i) => { if (XP_T[i]) { p.n = XP_T[i][0]; p.d = XP_T[i][1]; } });
   const scene = root.querySelector('.xp-rot');
   const list = root.querySelector('.xp-list');
   const range = root.querySelector('.xp-range');

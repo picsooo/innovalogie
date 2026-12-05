@@ -161,8 +161,8 @@ footer{background:var(--navy);color:#dfe6ef;border:0;margin-top:80px}
 /* ===== slider accueil ===== */
 .hslider{position:relative}
 .hs-track{position:relative;aspect-ratio:1/1.05;max-height:620px;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#0d1b2e}
-.hs-slide{position:absolute;inset:0;opacity:0;visibility:hidden;transform:scale(1.02);transition:opacity .7s ease,transform .9s ease,visibility .7s}
-.hs-slide.on{opacity:1;visibility:visible;transform:none}
+.hs-slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity 1s ease,visibility 1s}
+.hs-slide.on{opacity:1;visibility:visible}
 .hs-slide .hero-prod{position:absolute;inset:0;max-height:none;aspect-ratio:auto;border:0;border-radius:0}
 .hs-vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#0d1b2e}
 .hs-ov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:20px;background:linear-gradient(180deg,rgba(13,27,46,.35) 0%,transparent 30%,transparent 55%,rgba(13,27,46,.85) 100%);color:#fff;transition:opacity .4s}

@@ -149,7 +149,11 @@ def p_home(base, a, don):
     </div>
     <div class="hslider rv d1" id="hslider">
       <div class="hs-track">
-        <div class="hs-slide on" data-i="0">
+        <div class="hs-slide hs-vid on" data-i="0">
+          <video src="{a}video-fondateur.mp4" poster="{a}video-poster.jpg" playsinline preload="none"></video>
+          <div class="hs-ov"><span class="hs-tag">Message du fondateur</span><button class="hs-play" type="button" aria-label="Lire la vidéo"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></button><p><b>Le fondateur d'INNOVALOGIE présente le projet</b>Pourquoi l'AKKAY-300, et à qui il est destiné</p></div>
+        </div>
+        <div class="hs-slide" data-i="1">
           <div class="hero-prod">
             <div class="halo"></div><div class="orbit"></div>
             <img src="{a}akkay-cut.webp" alt="Fauteuil roulant électrique AKKAY-300">
@@ -159,16 +163,12 @@ def p_home(base, a, don):
             <span class="chip c3"><b>150 kg</b>charge utile</span>
           </div>
         </div>
-        <div class="hs-slide hs-vid" data-i="1">
-          <video src="{a}video-fondateur.mp4" poster="{a}video-poster.jpg" playsinline preload="none"></video>
-          <div class="hs-ov"><span class="hs-tag">Message du fondateur</span><button class="hs-play" type="button" aria-label="Lire la vidéo"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></button><p><b>Le fondateur d'INNOVALOGIE présente le projet</b>Pourquoi l'AKKAY-300, et à qui il est destiné</p></div>
-        </div>
         <div class="hs-slide hs-vid" data-i="2">
           <video src="{a}livraison-1.mp4" poster="{a}livraison-1-poster.jpg" playsinline preload="none"></video>
           <div class="hs-ov"><span class="hs-tag hs-ok">Jour 1 · premier fauteuil livré</span><button class="hs-play" type="button" aria-label="Lire la vidéo"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></button><p><b>La remise du premier fauteuil</b>Un bénéficiaire découvre son autonomie</p></div>
         </div>
       </div>
-      <div class="hs-nav"><button class="hs-arr" data-d="-1" type="button" aria-label="Précédent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 6l-6 6 6 6"/></svg></button><div class="hs-dots"><button class="on" type="button" aria-label="Le fauteuil"></button><button type="button" aria-label="Message du fondateur"></button><button type="button" aria-label="Premier fauteuil livré"></button></div><button class="hs-arr" data-d="1" type="button" aria-label="Suivant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l6 6-6 6"/></svg></button></div>
+      <div class="hs-nav"><button class="hs-arr" data-d="-1" type="button" aria-label="Précédent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 6l-6 6 6 6"/></svg></button><div class="hs-dots"><button class="on" type="button" aria-label="Message du fondateur"></button><button type="button" aria-label="Le fauteuil"></button><button type="button" aria-label="Premier fauteuil livré"></button></div><button class="hs-arr" data-d="1" type="button" aria-label="Suivant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l6 6-6 6"/></svg></button></div>
     </div>
   </div>
   </div>
@@ -404,6 +404,6 @@ for version, prefix in (('c', ''),):
         html = head(a, version) + nav(base, a, don, slug) + fn(base, a, don) + foot(base, a, don, slug, version, up)
         out = os.path.join(ROOT, *parts, 'index.html')
         os.makedirs(os.path.dirname(out), exist_ok=True)
-        html = html.replace('VER', '20261205b')
+        html = html.replace('VER', '20261205c')
         open(out, 'w', encoding='utf-8').write(html)
         print('ok', out.replace(ROOT, ''))
