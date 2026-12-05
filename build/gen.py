@@ -72,7 +72,7 @@ def foot(base, a, don, slug, version, up):
     <div><h5>Campagne</h5><ul><li><a href="{don}">Parrainer un fauteuil</a></li><li><a href="{FZ}" target="_blank" rel="noopener">Page FundRazr</a></li><li><a href="{base}impact/">Associations partenaires</a></li></ul></div>
     <div><h5>Contact</h5><ul><li><a href="mailto:innovalogie@gmail.com">innovalogie@gmail.com</a></li><li>Alger, Algérie</li></ul></div>
   </div>
-  <div class="fbot"><span>© 2026 INNOVALOGIE — AKKAY-300 · Made in Algeria</span><span>Fauteuil conçu selon la norme EN 12184:2022 · homologation ANPP en cours</span></div>
+  <div class="fbot"><span>© 2026 INNOVALOGIE — AKKAY-300 · Made in Algeria</span><span>Norme EN 12184:2022 (catégorie B) en cours d'obtention · homologation ANPP en cours</span></div>
 </div></footer>
 <script src="{a}site.js?v=VER"></script>{xp}
 </body>
@@ -105,7 +105,7 @@ def specs_grid():
     items = [('Vitesse max.', '10<small>km/h</small>', 'Intérieur & extérieur'), ('Charge utile', '150<small>kg</small>', 'Châssis acier renforcé'),
              ('Pente sûre', '11,5<small>°</small>', 'Trottoirs et rampes'), ('Moteurs', '2×320<small>W</small>', 'Motoréducteurs 24 V'),
              ('Batteries', '55<small>Ah</small>', 'Pack étanche Plomb/Gel 24 V'), ('Roues', '14″/9″', 'Arrière motrices / avant'),
-             ('Intégration', '60<small>%</small>', 'Fabrication locale'), ('Norme', 'EN<small>12184</small>', 'Catégorie B · 2022')]
+             ('Intégration', '60<small>%</small>', 'Fabrication locale'), ('Norme', 'EN<small>12184</small>', 'Catégorie B · en cours d\u2019obtention')]
     return '<div class="specs rv">' + ''.join(f'<div class="sp"><span class="mono">{a}</span><div class="v">{b}</div><p>{c}</p></div>' for a, b, c in items) + '</div>'
 
 
@@ -152,12 +152,12 @@ def p_home(base, a, don):
       <img src="{a}akkay-cut.webp" alt="Fauteuil roulant électrique AKKAY-300">
       <div class="floor"></div>
       <span class="chip c1"><b>2 × 320 W</b>motorisation</span>
-      <span class="chip c2"><b>EN 12184</b>catégorie B</span>
+      <span class="chip c2"><b>EN 12184</b>en cours d'obtention</span>
       <span class="chip c3"><b>150 kg</b>charge utile</span>
     </div>
   </div>
 </header>
-<div class="marq"><div class="t">{"".join(f"<span>{x}</span>" for x in ["Norme EN 12184:2022", "Catégorie B", "60 % d'intégration locale", "2 × 320 W", "24 V · 55 Ah", "150 kg de charge utile", "SAV & pièces en Algérie"] * 2)}</div></div>
+<div class="marq"><div class="t">{"".join(f"<span>{x}</span>" for x in ["Norme EN 12184 en cours d'obtention", "Catégorie B", "60 % d'intégration locale", "2 × 320 W", "24 V · 55 Ah", "150 kg de charge utile", "SAV & pièces en Algérie"] * 2)}</div></div>
 
 <section><div class="wrap">
   <div class="sh"><div><span class="mono rv">01 — Le produit</span><h2 class="display rv d1">Pensé pour le confort, <span class="gt">bâti pour le terrain algérien.</span></h2></div>
@@ -179,7 +179,7 @@ def p_home(base, a, don):
   <div class="g3">
     <div class="card rv"><div class="ic">{I['flag']}</div><h3>Ingénierie algérienne</h3><p>Conçu par une équipe d'ingénieurs algériens, avec 60 % d'intégration locale.</p></div>
     <div class="card rv d1"><div class="ic">{I['tool']}</div><h3>SAV de proximité</h3><p>Batteries et pièces disponibles en Algérie : plus de fauteuil immobilisé faute de pièces importées.</p></div>
-    <div class="card rv d2"><div class="ic">{I['cert']}</div><h3>Norme européenne</h3><p>Développé selon la norme EN 12184:2022 (catégorie B), essais en laboratoire et homologation ANPP en cours.</p></div>
+    <div class="card rv d2"><div class="ic">{I['cert']}</div><h3>Norme européenne</h3><p>Certification EN 12184:2022 (catégorie B) en cours d'obtention : essais en laboratoire et homologation ANPP en cours.</p></div>
   </div>
 </div></section>
 
@@ -223,7 +223,8 @@ def p_akkay(base, a, don):
   <div class="sh"><div><span class="mono rv">Fiche technique</span><h2 class="display rv d1">Les chiffres <span class="gt">qui comptent.</span></h2></div></div>
   {specs_grid()}
   <div class="tbox rv" style="margin-top:22px"><table class="tech">
-    <tr><th>Catégorie</th><td>B — usage intérieur et extérieur (EN 12184:2022)</td></tr>
+    <tr><th>Catégorie</th><td>B — usage intérieur et extérieur</td></tr>
+    <tr><th>Norme</th><td>EN 12184:2022 — certification en cours d'obtention</td></tr>
     <tr><th>Châssis</th><td>Acier renforcé, pliable</td></tr>
     <tr><th>Roues</th><td>Arrière motrices 14″ · avant pivotantes 9″</td></tr>
     <tr><th>Motorisation</th><td>2 motoréducteurs 320 W, 24 V</td></tr>
@@ -328,7 +329,7 @@ def p_about(base, a, don):
   <div class="sh"><div><span class="mono rv">Nos engagements</span><h2 class="display rv d1">Ce qui nous <span class="gt">guide.</span></h2></div></div>
   <div class="g4">
     <div class="card rv"><div class="ic">{I['flag']}</div><h3>Ingénierie locale</h3><p>Concevoir et fabriquer en Algérie, avec 60 % d'intégration locale.</p></div>
-    <div class="card rv d1"><div class="ic">{I['cert']}</div><h3>Exigence</h3><p>Un développement aligné sur la norme EN 12184:2022 et l'homologation ANPP.</p></div>
+    <div class="card rv d1"><div class="ic">{I['cert']}</div><h3>Exigence</h3><p>Un développement aligné sur la norme EN 12184:2022, dont la certification est en cours d'obtention, et l'homologation ANPP.</p></div>
     <div class="card rv d2"><div class="ic">{I['tool']}</div><h3>Proximité</h3><p>Un SAV et des pièces disponibles près des utilisateurs.</p></div>
     <div class="card rv d3"><div class="ic">{I['eye']}</div><h3>Transparence</h3><p>Avancement documenté, remises filmées, défis assumés.</p></div>
   </div>
@@ -367,7 +368,7 @@ def p_contact(base, a, don):
   <div class="rv">
     <details open><summary>Peut-on acheter l'AKKAY-300 ?</summary><p>Pas encore. INNOVALOGIE est en phase de prototypage et de développement industriel et ne commercialise pas encore ses produits. Les premiers fauteuils sont remis gratuitement via la campagne de parrainage.</p></details>
     <details><summary>Comment un bénéficiaire est-il choisi ?</summary><p>Les bénéficiaires sont identifiés avec nos associations partenaires (ASIMC, Kafel el Yatim, Cœurs Cléments du Monde). La remise se fait en main propre, avec reportage photo/vidéo.</p></details>
-    <details><summary>Le fauteuil est-il certifié ?</summary><p>Il est développé selon la norme EN 12184:2022 (catégorie B). Les essais en laboratoire accrédité et l'homologation ANPP font partie des prochaines étapes financées par la campagne.</p></details>
+    <details><summary>Le fauteuil est-il certifié ?</summary><p>Pas encore : la certification EN 12184:2022 (catégorie B) est en cours d'obtention. Le fauteuil est développé selon les exigences de cette norme. Les essais en laboratoire accrédité et l'homologation ANPP font partie des prochaines étapes financées par la campagne.</p></details>
     <details><summary>Qu'en est-il de l'entretien ?</summary><p>Les batteries et pièces sont disponibles localement et notre atelier assure le suivi de maintenance des fauteuils remis.</p></details>
   </div>
 </div></section>
